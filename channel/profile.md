@@ -33,6 +33,25 @@ Lessons:
 | From TikTok Dancer to Grammy Nominee | 0:48 | 1.3K (flat after 8h) | 62.9% | 0:17 (~35%) |
 Lessons: both passed the ~1K seed test, then stalled, with stayed-to-watch under 70% and % viewed under 65%. Bio/"rise" stories give no reason to stay or comment. Next: ≤30–33s, a debatable thesis as the hook, every beat a but/therefore, end on an either/or question that loops into the hook, plus a pinned pick-a-side comment.
 
+## Shorts batch 2 results (checked 2026-11-24, views only; retention not pulled yet)
+| Short | Length | Views | Comments |
+|---|---|---|---|
+| Is Zendaya Overrated? | 0:34 | 1,711 | 2 |
+| Ranking Hollywood's Most Hated Women of 2026 | 0:45 | **12** | 0 |
+| They Called Taylor Swift a Fake Fan. Twice. | 0:38 | 1,326 | 0 |
+| Sabrina Gets Away With It. Sydney Doesn't. | 0:34 | 1,517 | 1 |
+| Every Time They Cancel Her, She Gets Richer | 0:35 | 1,530 | 1 |
+| OnlyFans Money: Real vs Fake | 0:39 | 1,589 | 0 |
+Retention (Studio, 2026-11-24):
+| Short | Stayed | Avg watched | Seed audience | Where it drops |
+|---|---|---|---|---|
+| Zendaya | 55.6% | ~10.7s / 33s | Men 25–34, India 17% | 0:03: still photo + duplicate text, then a 4:5 windowed clip |
+| Ana de Armas | 62.9% | ~12.6s / 41s | Men 25–34, India 24% | first ~5s: half leave, then flat |
+| Addison Rae | 63.0% | ~11.8s / 48s | Women 13–17, US 34% | 0:08: moving TikTok hook held, the bio ("Lafayette, Louisiana") lost them |
+96–99% new viewers on all three. There's no core audience yet, so the seed pool is random.
+
+Lessons: the batch-1 fixes (shorter, debate hook, "pick a side" ending) didn't break the ~1.5K ceiling, and "pick a side" got 0–2 comments. Every video stops at the same seed-test number whatever the topic, so the bottleneck is probably something they all share (opening frames, TTS voice, stills-heavy visuals), not the topic. "Most Hated Women" (12 views) got almost no distribution. Check it for a restriction or claim.
+
 ## Positioning (going forward)
 **ModelVault = the internet-fame channel.** It covers how creators, influencers and celebrities blew up, the viral moments, the drama, the money, the downfalls, and the AI models taking their jobs.
 

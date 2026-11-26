@@ -68,6 +68,8 @@ export const calculateMetadata: CalculateMetadataFunction<ResolvedProps> = async
   const tail = spec.format === "short" ? 0.7 : 0.8; // shorts: let the closing question land (0.15 felt like a cut)
   const last = scenes[scenes.length - 1];
   const durationInFrames = last ? last.startFrame + last.durationInFrames + Math.round(tail * FPS) : FPS;
+  // Hold the last shot through the tail (otherwise the final frames render black).
+  if (last) last.durationInFrames += Math.round(tail * FPS);
 
   return {
     durationInFrames,

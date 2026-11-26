@@ -1,0 +1,12 @@
+# Dossier: Erika Eleniak (checked 2026-11-24)
+- Born 1969-09-29, so 57. Baywatch (left after the early seasons to pursue film, her own account at Miss Understood ~20:11). Under Siege (1992) with Steven Seagal.
+- Miss Understood with Rachel Uchitel, YouTube QTZ8-ui3Sio (aired 2026-11-17):
+  - 31:29–31:34. Host: "Did you actually receive an eviction notice?" Erika: "I did. Yeah." **Confirmed, her own words.**
+  - 26:12–26:19. Host: TMZ says she's "on track to hit a million dollars this year for OnlyFans". **TMZ claim; attribute to TMZ.**
+  - 36:55–37:03. Paid the rent: "Couple months." **Her words.**
+  - 37:14–37:25. Host raises the "she wanted to be taken seriously, now OnlyFans" criticism.
+  - 37:56–38:00. "I feel like I'm the one that is calling the shots and that feels really good to be in control." **Her words.**
+  - 34:01. "You do not have to do it nude and I am not nude." (not used)
+- Other reports: ~$300K in 3 months and ~$10K a week (TMZ via IBTimes). Not used, because the numbers conflict.
+- "Most-watched show on Earth": Baywatch's widely cited Guinness record (1.1B weekly viewers).
+- Red lines: no Baywatch swimsuit footage, no OF content. Footage is podcasts and red carpets only.

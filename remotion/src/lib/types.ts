@@ -18,6 +18,7 @@ export type Visual = {
   focus?: number; // 0..1 horizontal subject position for 9:16 crops (tools/focus.py)
   zoom?: number; // extra static zoom for full-frame clips (e.g. 1.25) to push burned-in source text out of the caption zone
   anchor?: "top" | "center" | "bottom"; // which edge stays fixed when zooming (top pushes bottom text down, bottom pushes it up)
+  framing?: "fill" | "4:5" | "1:1"; // per-scene override of spec.framing (e.g. "fill" for the 0–3s hook)
 };
 
 export type Scene = {

@@ -1,0 +1,194 @@
+{
+  "slug": "sophie-rain-ai-fake",
+  "format": "short",
+  "title": "There's a Fake Sophie Rain Now",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Romantic 01.mp3",
+    "mood": "sensual",
+    "volume": 0.16,
+    "title": "Romantic 01",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Araujo": "Ah-rau-zho",
+    "Camilla": "Ka-mee-la"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Sophie Rain made ninety-five million dollars on OnlyFans. Her words.",
+      "text": "$95M?",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie Rain close-up, Club Random with Bill Maher",
+        "source": "https://www.youtube.com/watch?v=UjKx21ZXAnk",
+        "in": 34.0,
+        "out": 38.5,
+        "treatment": "zoom-punch",
+        "framing": "fill",
+        "file": "assets/s01.mp4",
+        "focus": 0.486
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "",
+      "text": "",
+      "visual": {
+        "type": "clip",
+        "query": "Full Send: 'last time I checked it was at $95 million'",
+        "source": "https://www.youtube.com/watch?v=wTbyoV7HS08",
+        "in": 2.1,
+        "out": 5.7,
+        "treatment": "none",
+        "volume": 0.8,
+        "file": "assets/s02.mp4",
+        "focus": 0.494
+      },
+      "sfx": null,
+      "est_sec": 3.6
+    },
+    {
+      "id": "s03",
+      "section": "turn",
+      "vo": "Now there's a second Sophie Rain. And she's not real.",
+      "text": "AI SOPHIE",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie Rain talking, Club Random",
+        "source": "https://www.youtube.com/watch?v=UjKx21ZXAnk",
+        "in": 47.0,
+        "out": 50.5,
+        "treatment": "zoom-punch",
+        "file": "assets/s03.mp4",
+        "focus": 0.466
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": "s04",
+      "section": "block-1",
+      "vo": "In July, AI pictures of her went viral.",
+      "text": "100% AI",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie Rain, Club Random",
+        "source": "https://www.youtube.com/watch?v=UjKx21ZXAnk",
+        "in": 61.0,
+        "out": 64.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s04.mp4",
+        "focus": 0.457
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s05",
+      "section": "block-1",
+      "vo": "Crying on a podcast. Wearing a hijab.",
+      "text": "",
+      "visual": {
+        "type": "clip",
+        "query": "Yahoo/Where Is The Buzz headline (Jul 20 2026) over blurred Sophie clip",
+        "source": "https://www.yahoo.com/entertainment/celebrity/articles/sophie-rain-blasts-fake-ai-174512131.html",
+        "treatment": "zoom-punch",
+        "framing": "fill",
+        "focus": 0.5,
+        "file": "assets/s05_card.mp4"
+      },
+      "sfx": "record-scratch"
+    },
+    {
+      "id": "s06",
+      "section": "block-1",
+      "vo": "The post claimed she'd converted, and changed her name.",
+      "text": "",
+      "visual": {
+        "type": "clip",
+        "query": "article paragraph: AI visuals + false conversion claim",
+        "source": "https://www.yahoo.com/entertainment/celebrity/articles/sophie-rain-blasts-fake-ai-174512131.html",
+        "treatment": "zoom-punch",
+        "framing": "fill",
+        "focus": 0.5,
+        "file": "assets/s06_card.mp4"
+      },
+      "sfx": "whip"
+    },
+    {
+      "id": "s07",
+      "section": "block-2",
+      "vo": "Her reply? The most disrespectful post she'd ever seen.",
+      "text": "",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie's X reply (Jul 20 2026), embed screenshot",
+        "source": "https://x.com/sophieraiin/status/2079171685161238916",
+        "treatment": "zoom-punch",
+        "framing": "fill",
+        "focus": 0.5,
+        "file": "assets/s07_card.mp4"
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s08",
+      "section": "block-2",
+      "vo": "And it didn't stop. This week, a fake clip with her face got so big, people asked Grok if it was real.",
+      "text": "IS IT REAL?",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie Rain, Club Random",
+        "source": "https://www.youtube.com/watch?v=UjKx21ZXAnk",
+        "in": 274.0,
+        "out": 278.5,
+        "treatment": "zoom-punch",
+        "file": "assets/s08.mp4",
+        "focus": 0.486
+      },
+      "sfx": "ding"
+    },
+    {
+      "id": "s09",
+      "section": "block-2",
+      "vo": "Grok's answer? Fake.",
+      "text": "",
+      "visual": {
+        "type": "clip",
+        "query": "Grok reply (Nov 22 2026), first paragraph only",
+        "source": "https://x.com/grok/status/2124279499416076727",
+        "treatment": "zoom-punch",
+        "framing": "fill",
+        "focus": 0.5,
+        "file": "assets/s09_card.mp4"
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s10",
+      "section": "outro",
+      "vo": "So if AI can copy Sophie Rain, does the real one still win? Pick a side.",
+      "text": "REAL or AI?",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie Rain close-up (same as s01)",
+        "source": "https://www.youtube.com/watch?v=UjKx21ZXAnk",
+        "in": 34.0,
+        "out": 39.6,
+        "treatment": "zoom-punch",
+        "framing": "fill",
+        "file": "assets/s10.mp4",
+        "focus": 0.492
+      },
+      "sfx": null
+    }
+  ]
+}

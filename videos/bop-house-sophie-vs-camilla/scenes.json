@@ -1,0 +1,220 @@
+{
+  "slug": "bop-house-sophie-vs-camilla",
+  "format": "short",
+  "title": "The Bop House Fell Apart: Sophie vs Camilla",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - See Line Funk.mp3",
+    "mood": "sensual",
+    "volume": 0.16,
+    "title": "See Line Funk",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Araujo": "Ah-rau-zho",
+    "Camilla": "Ka-mee-la"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "The Bop House made these girls millions.",
+      "text": "BOP HOUSE",
+      "visual": {
+        "type": "clip",
+        "query": "Bop House girls on Rodeo Drive (Hollywood Fix)",
+        "source": "https://www.youtube.com/watch?v=ENUAyGzVGwU",
+        "in": 20.0,
+        "out": 23.0,
+        "treatment": "zoom-punch",
+        "framing": "fill",
+        "file": "assets/s01.mp4",
+        "focus": 0.229
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "Then its two biggest stars stopped talking.",
+      "text": "SOPHIE vs CAMILLA",
+      "visual": {
+        "type": "clip",
+        "query": "Camilla Araujo, Becoming Her doc interview",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 50.0,
+        "out": 53.0,
+        "treatment": "zoom-punch",
+        "framing": "fill",
+        "file": "assets/s02.mp4",
+        "focus": 0.479
+      },
+      "sfx": "record-scratch"
+    },
+    {
+      "id": "s03",
+      "section": "turn",
+      "vo": "",
+      "text": "",
+      "visual": {
+        "type": "clip",
+        "query": "Full Send: Sophie 'Me and Camilla left at the same time... we had a falling out'",
+        "source": "https://www.youtube.com/watch?v=-MFTsm2S7yo",
+        "in": 6.0,
+        "out": 13.0,
+        "treatment": "none",
+        "volume": 0.8,
+        "focus": 0.62,
+        "file": "assets/s03.mp4"
+      },
+      "sfx": null,
+      "est_sec": 7.0
+    },
+    {
+      "id": "s04",
+      "section": "block-1",
+      "vo": "Sophie says she's made ninety-five million dollars.",
+      "text": "$95M",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie Rain, Club Random",
+        "source": "https://www.youtube.com/watch?v=UjKx21ZXAnk",
+        "in": 150.0,
+        "out": 153.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s04.mp4",
+        "focus": 0.455
+      },
+      "sfx": "ding"
+    },
+    {
+      "id": "s05",
+      "section": "block-1",
+      "vo": "Camilla? Over twenty million. Then this.",
+      "text": "$20M",
+      "visual": {
+        "type": "clip",
+        "query": "Camilla, Becoming Her doc",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 58.0,
+        "out": 62.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s05.mp4",
+        "focus": 0.53
+      },
+      "sfx": "ding"
+    },
+    {
+      "id": "s06",
+      "section": "block-1",
+      "vo": "",
+      "text": "",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her: 'over $20 million... mostly through OnlyFans. But today, I quit.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 48.8,
+        "out": 55.6,
+        "treatment": "none",
+        "volume": 0.8,
+        "file": "assets/s06.mp4",
+        "focus": 0.479
+      },
+      "sfx": null,
+      "est_sec": 6.8
+    },
+    {
+      "id": "s07",
+      "section": "block-2",
+      "vo": "Why the fallout? Sophie says their morals didn't line up.",
+      "text": "'MORALS'",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie on Full Send couch",
+        "source": "https://www.youtube.com/watch?v=-MFTsm2S7yo",
+        "in": 20.0,
+        "out": 23.0,
+        "treatment": "zoom-punch",
+        "focus": 0.62,
+        "file": "assets/s07.mp4"
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s08",
+      "section": "block-2",
+      "vo": "And the girls who stayed? Ask them where Camilla is.",
+      "text": "WHERE'S CAMILLA?",
+      "visual": {
+        "type": "clip",
+        "query": "Bop House girls on Rodeo (Hollywood Fix)",
+        "source": "https://www.youtube.com/watch?v=ENUAyGzVGwU",
+        "in": 262.0,
+        "out": 265.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s08.mp4",
+        "focus": 0.21
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": "s09",
+      "section": "block-2",
+      "vo": "",
+      "text": "",
+      "visual": {
+        "type": "clip",
+        "query": "Hollywood Fix: 'Is Camila coming?' 'She's never available... doing her own thing'",
+        "source": "https://www.youtube.com/watch?v=ENUAyGzVGwU",
+        "in": 276.5,
+        "out": 281.8,
+        "treatment": "none",
+        "volume": 0.8,
+        "file": "assets/s09.mp4",
+        "focus": 0.587
+      },
+      "sfx": null,
+      "est_sec": 5.3
+    },
+    {
+      "id": "s10",
+      "section": "payoff",
+      "vo": "Meanwhile, Sophie? The house welcomed her back.",
+      "text": "WELCOME BACK",
+      "visual": {
+        "type": "clip",
+        "query": "Bop House TikTok: welcome back Sophie (Christmas)",
+        "source": "https://www.tiktok.com/@bophouse/video/7578940459788111118",
+        "in": 0.0,
+        "out": 4.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s10.mp4",
+        "focus": 0.805
+      },
+      "sfx": "ding"
+    },
+    {
+      "id": "s11",
+      "section": "outro",
+      "vo": "So who really won the Bop House: Sophie or Camilla? Pick a side.",
+      "text": "SOPHIE or CAMILLA?",
+      "visual": {
+        "type": "clip",
+        "query": "Bop House girls on Rodeo (same as s01)",
+        "source": "https://www.youtube.com/watch?v=ENUAyGzVGwU",
+        "in": 20.0,
+        "out": 25.0,
+        "treatment": "zoom-punch",
+        "framing": "fill",
+        "file": "assets/s11.mp4",
+        "focus": 0.311
+      },
+      "sfx": null
+    }
+  ]
+}

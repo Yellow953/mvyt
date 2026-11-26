@@ -37,7 +37,16 @@ Never end with "thanks for watching" or a trailing breath.
 - After a Short pops, keep the next uploads on the same topic. Viewers land on the Shorts tab.
 - YPP flags "mass-produced / repetitious" content. Every Short needs a specific point of view and our own edit, not a TTS slideshow.
 
+## ModelVault retention data (2026-11-24, see channel/profile.md)
+All Shorts stall at ~1.5K with 55–63% stayed-to-watch. Where the curves drop:
+- **Still photo in 0–3s** (Zendaya: 55.6%, drop at 0:03). Open on a *moving* clip of her, never a still.
+- **Bio exposition** (Addison held to 0:08 on a moving TikTok clip, then fell off a cliff at "Addison Rae. Lafayette, Louisiana…"). No hometown, follower counts or background in the first 10s.
+- **Duplicate text** (hook box + caption saying the same words). Use one text layer in the hook.
+- **First payoff by ~8s.** Retention held while a transformation was promised and dropped once it turned into a timeline.
+
 ## Shorts checklist (pass/fail)
+- [ ] 0–3s is a moving clip of the featured woman (no still, no 4:5 window); one text layer, not hook box + matching caption
+- [ ] No bio/background in the first 10s; first payoff by ~8s
 - [ ] Frame 1 is the hook (no logo or intro)
 - [ ] The VO hook lands by 1.5s, and the text hook is 3–7 words in the safe zone
 - [ ] A turn by about 5–8s

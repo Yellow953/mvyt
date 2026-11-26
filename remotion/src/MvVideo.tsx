@@ -23,7 +23,7 @@ export const MvVideo: React.FC<ResolvedProps> = ({ slug, spec, scenes, pages, ha
       {/* Visual track: one sequence per scene */}
       {scenes.map((sc) => (
         <Sequence key={sc.id} name={`${sc.id} · ${sc.section ?? ""}`} from={sc.startFrame} durationInFrames={sc.durationInFrames}>
-          <Visual scene={{ ...sc, spec_slug: slug }} format={format} framing={framing} />
+          <Visual scene={{ ...sc, spec_slug: slug }} format={format} framing={sc.visual?.framing ?? framing} />
           {sc.text && sc.visual && !["stat", "graphic", "text-card"].includes(sc.visual.type) && (
             <OnScreenText text={sc.text} format={format} />
           )}
