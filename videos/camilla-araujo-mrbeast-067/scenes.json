@@ -1,0 +1,205 @@
+{
+  "slug": "camilla-araujo-mrbeast-067",
+  "format": "short",
+  "title": "Camilla Araujo Was Player 067 in MrBeast's Squid Game",
+  "test": "search-led (Trends breakout: 'camilla araujo mr beast') + own-audio format",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Give It To Me Baby.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "Give It To Me Baby",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Araujo": "Ah-rau-zho",
+    "Camilla": "Ka-mee-la",
+    "MrBeast's": "Mister Beast's",
+    "MrBeast": "Mister Beast"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "",
+      "say": "The player, 067, is getting everyone's attention.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'The player, 067, is getting everyone's attention.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 221.6,
+        "out": 224.45,
+        "treatment": "none",
+        "volume": 0.55,
+        "framing": "fill",
+        "zoom": 1.1,
+        "anchor": "center",
+        "file": "assets/s01.mp4",
+        "focus": 0.522
+      },
+      "sfx": null
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "That's Camilla Araujo. Before OnlyFans. Before twenty million dollars.",
+      "text": "CAMILLA ARAUJO",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: close-up",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 201.0,
+        "out": 205.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s02.mp4",
+        "focus": 0.519
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s03",
+      "section": "block-1",
+      "vo": "",
+      "say": "specifically the Squid Game video, they just called me up and they were like, hey, do you want to come and film this video tomorrow?",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'specifically the Squid Game video, they just called me up and they were like, hey, do you want to come and film this video tomorrow?'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 202.4,
+        "out": 208.65,
+        "treatment": "none",
+        "volume": 0.55,
+        "file": "assets/s03.mp4",
+        "focus": 0.495
+      },
+      "sfx": null
+    },
+    {
+      "id": "s04",
+      "section": "block-1",
+      "vo": "",
+      "say": "I was like, yeah, let's do it. I showed up the next day and it just felt like I was filming with my friends.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'I was like, yeah, let's do it. I showed up the next day and it just felt like I was filming with my friends.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 209.2,
+        "out": 214.55,
+        "treatment": "none",
+        "volume": 0.55,
+        "cover": {
+          "in": 215.0,
+          "out": 220.4
+        },
+        "file": "assets/s04.mp4",
+        "focus": 0.513
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "turn",
+      "vo": "That video now has almost a billion views.",
+      "text": "989M VIEWS",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: Squid Game crowd footage",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 225.0,
+        "out": 229.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s05.mp4",
+        "focus": 0.208
+      },
+      "sfx": "ding"
+    },
+    {
+      "id": "s06",
+      "section": "block-2",
+      "vo": "",
+      "say": "People had no idea what my name was. They only knew me as 067.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'People had no idea what my name was. They only knew me as 067.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 257.9,
+        "out": 262.4,
+        "treatment": "none",
+        "volume": 0.55,
+        "cover": {
+          "in": 188.0,
+          "out": 192.6
+        },
+        "file": "assets/s06.mp4",
+        "focus": 0.518
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "block-2",
+      "vo": "So she dropped out of college to chase that feeling. Then came OnlyFans.",
+      "text": "DROPPED OUT",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: ECU campus sign, then close-up",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 186.0,
+        "out": 190.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s07.mp4",
+        "focus": 0.533
+      },
+      "sfx": null
+    },
+    {
+      "id": "s08",
+      "section": "payoff",
+      "vo": "",
+      "say": "made over 20 million dollars. And yeah, mostly through OnlyFans.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'made over 20 million dollars. And yeah, mostly through OnlyFans.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 50.8,
+        "out": 54.45,
+        "treatment": "none",
+        "volume": 0.55,
+        "cover": {
+          "in": 50.0,
+          "out": 53.9
+        },
+        "file": "assets/s08.mp4",
+        "focus": 0.483
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "outro",
+      "vo": "All because MrBeast's crew called her the day before. Would you have said yes?",
+      "text": "WOULD YOU?",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: money montage (SFW)",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 597.0,
+        "out": 601.5,
+        "treatment": "zoom-punch",
+        "file": "assets/s09.mp4",
+        "focus": 0.513
+      },
+      "sfx": null
+    }
+  ]
+}

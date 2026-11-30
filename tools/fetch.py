@@ -186,6 +186,14 @@ def cover(slug, sid, v, cookies=None):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", cov, "-i", main, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                     "-c:a", "copy", "-shortest", "-movflags", "+faststart", out], check=True)
     os.replace(out, main)
+    # the scene file now has the cover's picture: record its real size so Remotion frames it right
+    man = os.path.join(d, "assets", "assets.json")
+    items = json.load(open(man))
+    info = ffprobe(main)
+    for it in items:
+        if it["file"] == v["file"]:
+            it.update({k: info[k] for k in ("width", "height", "duration") if info.get(k)})
+    json.dump(items, open(man, "w"), indent=1)
     print("  %s: audio %s–%s under cover shot %s–%s" % (sid, v.get("in"), v.get("out"), c.get("in"), c.get("out")))
     return v["file"]
 

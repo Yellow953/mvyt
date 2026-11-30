@@ -60,6 +60,8 @@ Lessons: the batch-1 fixes (shorter, debate hook, "pick a side" ending) didn't b
 
 Lessons: the first Short to break the ~1.5K ceiling did it through **search**, not the feed. Its stayed-to-watch (56%) is actually the worse of the two. The title leads with an exact name people type ("Sophie Rain"), and it is pinned to a live news moment (the Grok fake clip, Nov 21). The Bop House title leads with "The Bop House", got almost no search, and died like every other feed-only Short. The feed problem is still there: the new openings (moving clip, real-voice receipt, no bio) didn't lift stayed-to-watch above 61%. Likes are ~0.5% of views and 0 subs on both.
 
+**Search playbook (2026-11-30):** Sophie Rain gets ~10x the YouTube-search interest of anyone else in the niche. Find question-style autocomplete queries and Trends breakouts that YouTube answers only with reposts or small channels. Make the title the query, name first. Workflow in research/2026-11-30_search-demand/report.md.
+
 ## Positioning (going forward)
 **ModelVault = the internet-fame channel.** It covers how creators, influencers and celebrities blew up, the viral moments, the drama, the money, the downfalls, and the AI models taking their jobs.
 
