@@ -174,6 +174,22 @@ def get(slug, url, t_from=None, t_to=None, name=None, scene=None, note="", cooki
     return rel
 
 
+def cover(slug, sid, v, cookies=None):
+    """visual.cover = {"in": a, "out": b, "source"?: url}: keep the scene clip's audio (e.g. her own voice) but show a
+    different shot under it (e.g. to skip a shot we can't use). The cover range must be at least as long as in/out."""
+    d = vdir(slug)
+    c = v["cover"]
+    crel = get(slug, c.get("source") or v["source"], c.get("in"), c.get("out"), name=sid + "-cover", cookies=cookies,
+               note="cover video for %s (audio from %s–%s)" % (sid, v.get("in"), v.get("out")))
+    main, cov = os.path.join(d, v["file"]), os.path.join(d, crel)
+    out = os.path.join(d, "assets", sid + ".mux.mp4")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", cov, "-i", main, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                    "-c:a", "copy", "-shortest", "-movflags", "+faststart", out], check=True)
+    os.replace(out, main)
+    print("  %s: audio %s–%s under cover shot %s–%s" % (sid, v.get("in"), v.get("out"), c.get("in"), c.get("out")))
+    return v["file"]
+
+
 def fill(scenes_path, cookies=None):
     spec = json.load(open(scenes_path))
     slug = spec["slug"]
@@ -185,6 +201,8 @@ def fill(scenes_path, cookies=None):
         try:
             v["file"] = get(slug, v["source"], v.get("in"), v.get("out"), scene=sc["id"], cookies=cookies,
                             note=v.get("query", ""))
+            if v.get("cover"):
+                v["file"] = cover(slug, sc["id"], v, cookies)
             ok += 1
         except Exception as e:
             print("FAIL %s: %s" % (sc["id"], e), file=sys.stderr)

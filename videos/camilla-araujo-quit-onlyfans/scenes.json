@@ -1,0 +1,265 @@
+{
+  "slug": "camilla-araujo-quit-onlyfans",
+  "format": "short",
+  "title": "Camilla Araujo Quit OnlyFans. Here's the Real Reason.",
+  "test": "own-audio format: her own voice carries ~half the runtime, Kokoro only bridges (59 words)",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Baileys.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "Baileys",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Araujo": "Ah-rau-zho",
+    "Camilla": "Ka-mee-la",
+    "MrBeast's": "Mister Beast's"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "",
+      "say": "I've gained over 30 million followers and made over 20 million dollars.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'I've gained over 30 million followers and made over 20 million dollars.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 48.6,
+        "out": 52.4,
+        "treatment": "none",
+        "volume": 0.55,
+        "cover": {
+          "in": 50.0,
+          "out": 53.9
+        },
+        "framing": "fill",
+        "file": "assets/s01.mp4",
+        "focus": 0.45,
+        "zoom": 1.3,
+        "anchor": "top"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "",
+      "say": "But today, I quit.",
+      "text": "SHE QUIT.",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'But today, I quit.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 55.5,
+        "out": 57.6,
+        "treatment": "none",
+        "volume": 0.55,
+        "cover": {
+          "in": 215.0,
+          "out": 217.1
+        },
+        "file": "assets/s02.mp4",
+        "focus": 0.507
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s03",
+      "section": "hook",
+      "vo": "",
+      "say": "But the reason probably isn't what you think.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'But the reason probably isn't what you think.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 58.0,
+        "out": 60.15,
+        "treatment": "none",
+        "volume": 0.55,
+        "file": "assets/s03.mp4",
+        "focus": 0.533
+      },
+      "sfx": null
+    },
+    {
+      "id": "s04",
+      "section": "context",
+      "vo": "Rewind. MrBeast's Squid Game made her go viral.",
+      "text": "PLAYER 067",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: MrBeast Squid Game footage, her as Player 067",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 221.5,
+        "out": 225.5,
+        "treatment": "zoom-punch",
+        "file": "assets/s04.mp4",
+        "focus": 0.51
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s05",
+      "section": "block-1",
+      "vo": "",
+      "say": "I chased the virality, I chased the fame, I chased that feeling again.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'I chased the virality, I chased the fame, I chased that feeling again.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 265.4,
+        "out": 269.95,
+        "treatment": "none",
+        "volume": 0.55,
+        "file": "assets/s05.mp4",
+        "focus": 0.468
+      },
+      "sfx": null
+    },
+    {
+      "id": "s06",
+      "section": "block-1",
+      "vo": "So she dropped out, started an OnlyFans, and nothing worked.",
+      "text": "NOTHING WORKED",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: close-up talking about her low point",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 386.0,
+        "out": 389.8,
+        "treatment": "zoom-punch",
+        "file": "assets/s06.mp4",
+        "focus": 0.473
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "turn",
+      "vo": "",
+      "say": "I realized that more views equals more money,",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'I realized that more views equals more money,'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 581.1,
+        "out": 585.5,
+        "treatment": "none",
+        "volume": 0.55,
+        "cover": {
+          "in": 795.0,
+          "out": 799.5
+        },
+        "file": "assets/s07.mp4",
+        "focus": 0.445
+      },
+      "sfx": "ding"
+    },
+    {
+      "id": "s08",
+      "section": "payoff",
+      "vo": "Twenty million dollars later, she quits. And the doc ends like this.",
+      "text": "THE REAL REASON",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: money montage (champagne toast, car, photoshoot), SFW shots only",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 597.0,
+        "out": 601.5,
+        "treatment": "zoom-punch",
+        "file": "assets/s08.mp4",
+        "focus": 0.513
+      },
+      "sfx": "riser"
+    },
+    {
+      "id": "s09",
+      "section": "payoff",
+      "vo": "",
+      "say": "And that's the exact reason I started Becoming Her.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'And that's the exact reason I started Becoming Her.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 829.6,
+        "out": 832.65,
+        "treatment": "none",
+        "volume": 0.55,
+        "cover": {
+          "in": 833.0,
+          "out": 836.1
+        },
+        "file": "assets/s09.mp4",
+        "focus": 0.474
+      },
+      "sfx": null
+    },
+    {
+      "id": "s10",
+      "section": "payoff",
+      "vo": "",
+      "say": "Spots are limited. So fill out the application.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: 'Spots are limited. So fill out the application.'",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 842.7,
+        "out": 846.35,
+        "treatment": "none",
+        "volume": 0.55,
+        "file": "assets/s10.mp4",
+        "focus": 0.475,
+        "zoom": 1.4,
+        "anchor": "top"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s11",
+      "section": "payoff",
+      "vo": "It's a paid mentorship. Reportedly two to six thousand dollars. Critics call it a scam.",
+      "text": "$2K–$6K",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: closing close-up",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 854.0,
+        "out": 858.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s11.mp4",
+        "focus": 0.44
+      },
+      "sfx": null
+    },
+    {
+      "id": "s12",
+      "section": "outro",
+      "vo": "So did Camilla Araujo really quit OnlyFans, or did she just find a better product?",
+      "text": "QUIT or REBRAND?",
+      "visual": {
+        "type": "clip",
+        "query": "Becoming Her doc: walking in glasses, then close-up",
+        "source": "https://www.youtube.com/watch?v=KyH6AIT4UZw",
+        "in": 825.0,
+        "out": 829.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s12.mp4",
+        "focus": 0.495
+      },
+      "sfx": null
+    }
+  ]
+}

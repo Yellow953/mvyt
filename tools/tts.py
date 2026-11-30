@@ -92,6 +92,47 @@ def unpron_words(words, pron):
     return out
 
 
+def clip_duration(path):
+    import subprocess
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                         capture_output=True, text=True).stdout.strip()
+    return float(out or 1.0)
+
+
+_whisper = None
+
+
+def clip_words(path, say, dur):
+    """Word timestamps for a clip's own audio (faster-whisper, local). If `say` (the exact quote) is given, its words
+    are shown instead of whisper's guesses: same count → whisper's timings, otherwise spread over the speech span."""
+    global _whisper
+    try:
+        from faster_whisper import WhisperModel
+        if _whisper is None:
+            _whisper = WhisperModel("small.en", device="cpu", compute_type="int8")
+        import subprocess
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                             capture_output=True, check=True).stdout  # decode ourselves: faster-whisper's PyAV path breaks here
+        segs, _ = _whisper.transcribe(np.frombuffer(pcm, dtype=np.float32), word_timestamps=True)
+        heard = [{"word": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)}
+                 for s in segs for w in s.words if w.word.strip() and w.start < dur]
+    except ImportError:
+        heard = []
+    if not say:
+        return heard
+    toks = say.split()
+    if len(toks) == len(heard):
+        return [dict(h, word=t) for h, t in zip(heard, toks)]
+    t0, t1 = (heard[0]["start"], min(heard[-1]["end"], dur)) if heard else (0.1, dur - 0.1)
+    w = [len(t) + 2 for t in toks]
+    out, c = [], t0
+    for t, n in zip(toks, w):
+        d = (t1 - t0) * n / sum(w)
+        out.append({"word": t, "start": round(c, 3), "end": round(c + d, 3)})
+        c += d
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("scenes", nargs="?")
@@ -121,8 +162,12 @@ def main():
     for sc in spec["scenes"]:
         vo = (sc.get("vo") or "").strip()
         if not vo:
-            dur = float(sc.get("est_sec") or 1.0)
-            audio, words = np.zeros(int(dur * SR), dtype=np.float32), []
+            v = sc.get("visual") or {}
+            clip = os.path.join(os.path.dirname(os.path.abspath(a.scenes)), v["file"]) if v.get("file") else None
+            dur = float(sc.get("est_sec") or (clip_duration(clip) if clip and v.get("volume") else 1.0))
+            audio = np.zeros(int(dur * SR), dtype=np.float32)
+            # her own voice: caption it too (mute viewers), with real word timings from the clip audio
+            words = clip_words(clip, sc.get("say"), dur) if clip and v.get("volume") else []
         else:
             audio, words = synth(apply_pron(vo, pron), voice, speed)
             words = unpron_words(words, pron)
@@ -132,7 +177,7 @@ def main():
                         "words": [dict(w, start=round(w["start"] + t, 3), end=round(w["end"] + t, 3)) for w in words]})
         full += [audio, gap]
         t += dur + a.gap
-        print("%-5s %5.2fs  %s" % (sc["id"], dur, vo[:70]))
+        print("%-5s %5.2fs  %s" % (sc["id"], dur, (vo or "[clip] " + " ".join(w["word"] for w in words))[:70]))
 
     sf.write(os.path.join(outdir, "voice.wav"), np.concatenate(full), SR)
     json.dump({"voice": voice, "speed": speed, "sample_rate": SR, "total": round(t, 3), "scenes": timings},

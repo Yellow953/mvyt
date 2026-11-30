@@ -41,3 +41,5 @@ Rules:
 - `est_sec` ≈ words ÷ 2.5. Duration after TTS is the source of truth.
 - `visual.query` must be specific enough to search (a person + an event + the platform), not "b-roll".
 - `graphic` and `stat` scenes put their content in `text`. For example a stat card: `"text": "$2.3M | 11 months"`.
+- **Own-audio scenes** (her real voice as the audio): `"vo": ""`, `visual.volume` > 0, and optional `"say"` with the exact quote. `tools/tts.py` captions them with faster-whisper word timings (`say` overrides whisper's spelling). Leave `est_sec` out so the clip length sets the duration.
+- **`visual.cover`** `{"in": a, "out": b}`: keeps the audio from `in`–`out` but shows a different shot from the same source (or `cover.source`) under it, e.g. to skip a shot that crosses a red line. `tools/fetch.py fill` downloads both and muxes them. The cover range must be at least as long as the audio range.

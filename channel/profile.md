@@ -52,6 +52,14 @@ Retention (Studio, 2026-11-24):
 
 Lessons: the batch-1 fixes (shorter, debate hook, "pick a side" ending) didn't break the ~1.5K ceiling, and "pick a side" got 0–2 comments. Every video stops at the same seed-test number whatever the topic, so the bottleneck is probably something they all share (opening frames, TTS voice, stills-heavy visuals), not the topic. "Most Hated Women" (12 views) got almost no distribution. Check it for a restriction or claim.
 
+## Shorts batch 3 results (checked 2026-11-30)
+| Short | Length | Views | Stayed | Traffic (last 48h) | Seed audience |
+|---|---|---|---|---|---|
+| The Bop House Fell Apart: Sophie vs Camilla | 0:46 | 1.3K (flat after day 1, 64 views in last 48h) | 60.9% | Shorts feed 53 / browse 6 | Men 25–34, Australia 15% |
+| There's a Fake Sophie Rain Now | 0:40 | **2.0K and climbing**, above typical (718 in last 48h) | 56.0% | **YouTube search 509** / feed 168 | Men 13–17, US 30% |
+
+Lessons: the first Short to break the ~1.5K ceiling did it through **search**, not the feed. Its stayed-to-watch (56%) is actually the worse of the two. The title leads with an exact name people type ("Sophie Rain"), and it is pinned to a live news moment (the Grok fake clip, Nov 21). The Bop House title leads with "The Bop House", got almost no search, and died like every other feed-only Short. The feed problem is still there: the new openings (moving clip, real-voice receipt, no bio) didn't lift stayed-to-watch above 61%. Likes are ~0.5% of views and 0 subs on both.
+
 ## Positioning (going forward)
 **ModelVault = the internet-fame channel.** It covers how creators, influencers and celebrities blew up, the viral moments, the drama, the money, the downfalls, and the AI models taking their jobs.
 
