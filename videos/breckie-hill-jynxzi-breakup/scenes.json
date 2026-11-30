@@ -1,0 +1,186 @@
+{
+  "slug": "breckie-hill-jynxzi-breakup",
+  "format": "short",
+  "title": "Why Did Breckie Hill and Jynxzi Break Up?",
+  "test": "search-led (autocomplete: 'why did breckie hill and jynxzi break up'; Trends breckie hill avg 78) + own-audio format",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Lo-Fi 03.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "Lo-Fi 03",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Jynxzi": "Jinx-ee",
+    "Breckie": "Brecky"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "",
+      "say": "He was looking up other girls while we were together, and that hurt me.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "No Jumper (Aug 2026): Breckie on why they split",
+        "source": "https://www.youtube.com/watch?v=WLUyn2s58hY",
+        "in": 375.8,
+        "out": 379.55,
+        "treatment": "none",
+        "volume": 0.28,
+        "focus": 0.8,
+        "file": "assets/s01.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s02",
+      "section": "context",
+      "vo": "Breckie Hill and Jynxzi were streaming's biggest couple. They broke up at least three times.",
+      "text": "3 BREAKUPS",
+      "visual": {
+        "type": "clip",
+        "query": "No Jumper: Breckie close-up",
+        "source": "https://www.youtube.com/watch?v=WLUyn2s58hY",
+        "in": 216.0,
+        "out": 221.0,
+        "treatment": "zoom-punch",
+        "focus": 0.55,
+        "file": "assets/s02.mp4"
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s03",
+      "section": "block-1",
+      "vo": "The first time, he took the blame.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Jynxzi 'we broke up...' (May 2024)",
+        "source": "https://www.youtube.com/watch?v=MdMLPzZr-Jw",
+        "in": 0.0,
+        "out": 3.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s03.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s04",
+      "section": "block-1",
+      "vo": "",
+      "say": "It's not her fault at all. It's majority my fault.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Jynxzi: 'majority my fault'",
+        "source": "https://www.youtube.com/watch?v=MdMLPzZr-Jw",
+        "in": 52.0,
+        "out": 55.05,
+        "treatment": "none",
+        "volume": 0.75,
+        "file": "assets/s04.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "turn",
+      "vo": "Then they split again. And this summer, she finally said why.",
+      "text": "SHE SAID WHY",
+      "visual": {
+        "type": "clip",
+        "query": "No Jumper: Breckie",
+        "source": "https://www.youtube.com/watch?v=WLUyn2s58hY",
+        "in": 150.0,
+        "out": 154.5,
+        "treatment": "zoom-punch",
+        "focus": 0.55,
+        "file": "assets/s05.mp4"
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s06",
+      "section": "block-2",
+      "vo": "",
+      "say": "He's so passionate about streaming. It's like nothing else in the world matters to him.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "No Jumper: 'nothing else in the world matters to him'",
+        "source": "https://www.youtube.com/watch?v=WLUyn2s58hY",
+        "in": 17.3,
+        "out": 22.65,
+        "treatment": "none",
+        "volume": 0.4,
+        "focus": 0.8,
+        "file": "assets/s06.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "block-2",
+      "vo": "",
+      "say": "But if you can't pay a little bit of attention to anything else in your life, I don't think you should be in a relationship.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "No Jumper: 'you shouldn't be in a relationship'",
+        "source": "https://www.youtube.com/watch?v=WLUyn2s58hY",
+        "in": 296.6,
+        "out": 302.85,
+        "treatment": "none",
+        "volume": 0.4,
+        "focus": 0.8,
+        "file": "assets/s07.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s08",
+      "section": "payoff",
+      "vo": "",
+      "say": "So that hurt me, and he knew I was hurt, and I don't think he's a bad guy because of it.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "No Jumper: 'not a bad guy'",
+        "source": "https://www.youtube.com/watch?v=WLUyn2s58hY",
+        "in": 382.7,
+        "out": 387.05,
+        "treatment": "none",
+        "volume": 0.4,
+        "focus": 0.8,
+        "file": "assets/s08.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "outro",
+      "vo": "So who's really to blame: him, or the stream?",
+      "text": "HIM or THE STREAM?",
+      "visual": {
+        "type": "clip",
+        "query": "No Jumper: Breckie",
+        "source": "https://www.youtube.com/watch?v=WLUyn2s58hY",
+        "in": 222.0,
+        "out": 226.0,
+        "treatment": "zoom-punch",
+        "focus": 0.55,
+        "file": "assets/s09.mp4"
+      },
+      "sfx": null
+    }
+  ]
+}

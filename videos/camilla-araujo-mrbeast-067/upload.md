@@ -1,4 +1,4 @@
-# Upload: camilla-araujo-mrbeast-067 (Short)
+# Upload: camilla-araujo-mrbeast-067 (Short) · schedule: Fri Dec 4
 
 **Title:** Camilla Araujo Was Player 067 in MrBeast's Squid Game
 

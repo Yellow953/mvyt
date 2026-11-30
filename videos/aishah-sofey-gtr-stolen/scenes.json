@@ -1,0 +1,216 @@
+{
+  "slug": "aishah-sofey-gtr-stolen",
+  "format": "short",
+  "title": "Aishah Sofey's GT-R Was Stolen Live on Stream. Was It Staged?",
+  "test": "search-led (Trends: aishah sofey avg 40; 'aishah sofey car stolen' answered only by tiny uploads) + own-audio format",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Hip Hop 03.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "Hip Hop 03",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Aishah": "Eye-sha",
+    "Sofey": "So-fee",
+    "GT-R": "G T R"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "",
+      "say": "My car was stolen last night",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Aishah's own stream recap 'They Stole My Car..' (Nov 28)",
+        "source": "https://www.youtube.com/watch?v=qVZcGlEI_1k",
+        "in": 7.6,
+        "out": 10.0,
+        "treatment": "none",
+        "volume": 0.55,
+        "framing": "fill",
+        "focus": 0.68,
+        "file": "assets/s01.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "",
+      "say": "out of the garage that I was supposed to be doing the GTA marathon in.",
+      "text": "STOLEN LIVE",
+      "visual": {
+        "type": "clip",
+        "query": "her audio under the stream footage of the GT-R leaving",
+        "source": "https://www.youtube.com/watch?v=qVZcGlEI_1k",
+        "in": 10.0,
+        "out": 13.6,
+        "treatment": "none",
+        "volume": 0.55,
+        "cover": {
+          "source": "https://www.youtube.com/watch?v=MssHyyFC7Yw",
+          "in": 127.5,
+          "out": 131.2
+        },
+        "file": "assets/s02.mp4",
+        "focus": 0.5
+      },
+      "sfx": null
+    },
+    {
+      "id": "s03",
+      "section": "context",
+      "vo": "She left her GTA 6 stream running overnight. Viewers watched someone drive off in her GT-R.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "stream footage: GT-R driving out of the garage",
+        "source": "https://www.youtube.com/watch?v=MssHyyFC7Yw",
+        "in": 131.0,
+        "out": 136.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s03.mp4",
+        "focus": 0.5
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s04",
+      "section": "block-1",
+      "vo": "",
+      "say": "They basically just said that, like, it's gone, and there's really nothing we can do about it.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Aishah on the police",
+        "source": "https://www.youtube.com/watch?v=qVZcGlEI_1k",
+        "in": 54.4,
+        "out": 58.8,
+        "treatment": "none",
+        "volume": 0.55,
+        "focus": 0.68,
+        "file": "assets/s04.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "block-1",
+      "vo": "",
+      "say": "There is a tracker in the car, but it literally still says it's at the garage.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Aishah on the tracker",
+        "source": "https://www.youtube.com/watch?v=qVZcGlEI_1k",
+        "in": 63.9,
+        "out": 68.75,
+        "treatment": "none",
+        "volume": 0.55,
+        "focus": 0.68,
+        "file": "assets/s05.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s06",
+      "section": "turn",
+      "vo": "Then the internet decided she faked it.",
+      "text": "STAGED?",
+      "visual": {
+        "type": "clip",
+        "query": "TMZ interview, Nov 25",
+        "source": "https://www.youtube.com/watch?v=w-p9ub0lEDg",
+        "in": 13.0,
+        "out": 16.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s06.mp4",
+        "focus": 0.487
+      },
+      "sfx": "record-scratch"
+    },
+    {
+      "id": "s07",
+      "section": "turn",
+      "vo": "",
+      "say": "I honestly, it's insane anyone would think that it's staged, because why?",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "TMZ: Aishah denies staging it",
+        "source": "https://www.youtube.com/watch?v=w-p9ub0lEDg",
+        "in": 7.35,
+        "out": 12.05,
+        "treatment": "none",
+        "volume": 0.95,
+        "file": "assets/s07.mp4",
+        "focus": 0.499
+      },
+      "sfx": null
+    },
+    {
+      "id": "s08",
+      "section": "block-2",
+      "vo": "",
+      "say": "I know you guys think everything is content.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Aishah to chat",
+        "source": "https://www.youtube.com/watch?v=qVZcGlEI_1k",
+        "in": 314.35,
+        "out": 315.9,
+        "treatment": "none",
+        "volume": 0.55,
+        "focus": 0.68,
+        "file": "assets/s08.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "payoff",
+      "vo": "",
+      "say": "$10,000 if you help me find my car.",
+      "text": "$10K REWARD",
+      "visual": {
+        "type": "clip",
+        "query": "Aishah: $10K reward",
+        "source": "https://www.youtube.com/watch?v=qVZcGlEI_1k",
+        "in": 364.0,
+        "out": 365.75,
+        "treatment": "none",
+        "volume": 0.55,
+        "focus": 0.68,
+        "file": "assets/s09.mp4"
+      },
+      "sfx": "ding"
+    },
+    {
+      "id": "s10",
+      "section": "outro",
+      "vo": "So what do you think: real theft, or content?",
+      "text": "REAL or STAGED?",
+      "visual": {
+        "type": "clip",
+        "query": "stream: Aishah in the garage with her cars",
+        "source": "https://www.youtube.com/watch?v=MssHyyFC7Yw",
+        "in": 0.0,
+        "out": 4.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s10.mp4",
+        "focus": 0.562
+      },
+      "sfx": null
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Upload: sophie-rain-nle-choppa-breakup (Short)
+# Upload: sophie-rain-nle-choppa-breakup (Short) · schedule: Wed Dec 2
 
 **Title:** Why Sophie Rain Broke Up With NLE Choppa
 

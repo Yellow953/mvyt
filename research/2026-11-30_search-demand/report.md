@@ -22,6 +22,16 @@ Method:
 | sophie rain playboy (TMZ Nov 24) | news | — | red line (sexualized), skip |
 | sophie rain onlyfans owner died | — | Radvinsky died 8 months ago | stale |
 
+## Round 2: other OnlyFans creators (same day)
+YouTube-search Trends, 30d avg: **Breckie Hill 78**, Aishah Sofey 40, Lily Phillips 31, Ari Kytsya 7, McKinley Richardson 6.
+| Query | Signal | Supply | Verdict |
+|---|---|---|---|
+| aishah sofey car stolen / gtr | news Nov 24–28 (TMZ) | tiny uploads, best is TMZ at 17.9K | **produced** |
+| why did breckie hill and jynxzi break up | autocomplete | long videos 100K–1M, no tight Short | **produced** |
+| lily phillips candace owens | Breakout | — | skip: the story is her "1,000 men" stunt (red line) |
+| mckinley richardson jack doherty | 424K median | bodycam/DV allegation (Mar 2025) | skip: sensitive + old |
+| breckie hill rezon | +90% | — | collab streams (Sept 2026), weak story |
+
 ## Repeatable workflow (use for every search-led Short)
 1. Trends: `trends.google.com/trends/explore?date=today%201-m&gprop=youtube&q=<up to 5 names>`. Compare the names, then open each one's Rising queries (7d).
 2. Autocomplete: `suggestqueries.google.com/complete/search?client=firefox&ds=yt&q=<name>` and `<name> and`, `why did <name>`.

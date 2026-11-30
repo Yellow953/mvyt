@@ -9,6 +9,10 @@ Research: research/2026-11-30_search-demand/report.md
 - **Status:** produced 2026-11-30 → videos/sophie-rain-nle-choppa-breakup
 ### Camilla Araujo Was Player 067 in MrBeast's Squid Game · short
 - **Status:** produced 2026-11-30 → videos/camilla-araujo-mrbeast-067
+### Aishah Sofey's GT-R Was Stolen Live on Stream. Was It Staged? · short
+- **Status:** produced 2026-11-30 → videos/aishah-sofey-gtr-stolen
+### Why Did Breckie Hill and Jynxzi Break Up? · short
+- **Status:** produced 2026-11-30 → videos/breckie-hill-jynxzi-breakup
 ### Sophie Rain x Bisoù (Midas collab) · short · ON HOLD
 - **Why:** "bisou" is the top rising query on Sophie Rain (+1,750%, 7 days). YouTube only has fan edits and reposts, no explainer.
 - **Blocked:** Bisoù's age is unverified (no public birth year, he only started on TikTok in 2026). Don't make it until he's confirmed 18+. Never frame it as a romance if he isn't.
