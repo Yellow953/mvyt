@@ -83,6 +83,21 @@ export const Visual: React.FC<{ scene: ResolvedScene & { spec_slug: string }; fo
   const verticalInLong = format === "long" && ar < 1;
   const fill = v.treatment === "blur-bg-fill" || verticalInLong;
 
+  // Full-width framing: the whole clip at 1080 wide, no side crop, sits just above the hook-text/caption zone.
+  if (format === "short" && v.fit === "width") {
+    const h = Math.round(1080 / ar);
+    const top = Math.max(0, Math.min(1920 - h, Math.max(230, 1010 - h))); // bottom edge ~y1010 (above hook text + captions); tall clips start at the 4:5 window top (230)
+    return (
+      <AbsoluteFill style={{ backgroundColor: "#000" }}>
+        <div style={{ position: "absolute", top, left: 0, width: 1080, height: h, overflow: "hidden" }}>
+          <Motion treatment={v.treatment ?? "none"}>
+            <Media scene={scene} fit="cover" />
+          </Motion>
+        </div>
+      </AbsoluteFill>
+    );
+  }
+
   // Window framing for landscape footage in Shorts: show more of the shot inside a 4:5 or 1:1 window on black.
   if (format === "short" && framing !== "fill" && ar > 1) {
     const h = framing === "4:5" ? 1350 : 1080;
@@ -93,7 +108,7 @@ export const Visual: React.FC<{ scene: ResolvedScene & { spec_slug: string }; fo
           <AbsoluteFill
             style={{
               scale: v.zoom ?? 1,
-              transformOrigin: `50% ${v.anchor === "top" ? 0 : v.anchor === "bottom" ? 100 : 50}%`,
+              transformOrigin: `${Math.round((v.zoomX ?? 0.5) * 100)}% ${v.anchor === "top" ? 0 : v.anchor === "bottom" ? 100 : 50}%`,
             }}
           >
             <Motion treatment={v.treatment ?? (v.type === "image" ? "ken-burns" : "none")}>
@@ -124,7 +139,7 @@ export const Visual: React.FC<{ scene: ResolvedScene & { spec_slug: string }; fo
         <AbsoluteFill
           style={{
             scale: v.zoom ?? 1,
-            transformOrigin: `50% ${v.anchor === "top" ? 0 : v.anchor === "bottom" ? 100 : 50}%`,
+            transformOrigin: `${Math.round((v.zoomX ?? 0.5) * 100)}% ${v.anchor === "top" ? 0 : v.anchor === "bottom" ? 100 : 50}%`,
           }}
         >
           <Motion treatment={v.treatment ?? (v.type === "image" ? "ken-burns" : "none")}>

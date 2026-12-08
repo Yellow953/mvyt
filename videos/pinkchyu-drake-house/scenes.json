@@ -1,0 +1,235 @@
+{
+  "slug": "pinkchyu-drake-house",
+  "format": "short",
+  "title": "Did Drake Actually Buy Pinkchyu's Mom a House?",
+  "test": "search + news (Piers Morgan Dec 4; autocomplete 'pinkchyu drake') · own-audio format · full-width landscape framing",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Lo-Fi 03.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "Lo-Fi 03",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Pinkchyu": "Pink-chew",
+    "NELK": "Nelk",
+    "Piers": "Peers"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Drake promised to buy her mom a house.",
+      "text": "DRAKE'S PROMISE",
+      "visual": {
+        "type": "clip",
+        "query": "Pinkchyu TikTok 'Bro is that Drake' (Casa Loma)",
+        "source": "https://www.tiktok.com/@pinkchyu/video/7686161577141193997",
+        "in": 0.0,
+        "out": 2.6,
+        "treatment": "none",
+        "zoom": 1.25,
+        "anchor": "top",
+        "file": "assets/s01.mp4",
+        "focus": 0.536
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "",
+      "say": "So you just get to pick one thing, anything in the world, and I'll buy it for you.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "NELK 20 v 1: Drake's offer",
+        "source": "https://www.youtube.com/watch?v=1aHBhmLGrL4",
+        "in": 2149.2,
+        "out": 2153.9,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.9,
+        "file": "assets/s02.mp4",
+        "focus": 0.841
+      },
+      "sfx": null
+    },
+    {
+      "id": "s03",
+      "section": "hook",
+      "vo": "",
+      "say": "Would you buy my mom a house? Oh yeah, I'd love to.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "NELK 20 v 1: house ask",
+        "source": "https://www.youtube.com/watch?v=1aHBhmLGrL4",
+        "in": 2160.55,
+        "out": 2163.8,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.9,
+        "file": "assets/s03.mp4",
+        "focus": 0.5
+      },
+      "sfx": null
+    },
+    {
+      "id": "s04",
+      "section": "context",
+      "vo": "That was August, on NELK's dating stream. Out of twenty women, he picked her.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "NELK 20 v 1: Pink intro",
+        "source": "https://www.youtube.com/watch?v=1aHBhmLGrL4",
+        "in": 276.0,
+        "out": 282.0,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s04.mp4",
+        "focus": 0.798
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s05",
+      "section": "block-1",
+      "vo": "",
+      "say": "You could pick any listing, send it to him, and he's gonna buy it. That's what he said.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "TMZ: Pinkchyu on the house deal",
+        "source": "https://www.youtube.com/watch?v=AAvliHEQhHc",
+        "in": 41.95,
+        "out": 46.9,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.9,
+        "file": "assets/s05.mp4",
+        "focus": 0.484
+      },
+      "sfx": null
+    },
+    {
+      "id": "s06",
+      "section": "block-1",
+      "vo": "Then he put her in his music video.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Drake PRINCESS music video (muted)",
+        "source": "https://www.youtube.com/watch?v=xFMdDMELQIY",
+        "in": 0.5,
+        "out": 3.3,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s06.mp4",
+        "focus": 0.429
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "turn",
+      "vo": "Four months later, Piers Morgan asked.",
+      "text": "SO... WHERE'S THE HOUSE?",
+      "visual": {
+        "type": "clip",
+        "query": "Piers Morgan Uncensored: Pinkchyu (Dec 4)",
+        "source": "https://www.youtube.com/watch?v=PriV9nRPVu8",
+        "in": 523.0,
+        "out": 527.0,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s07.mp4",
+        "focus": 0.526
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s08",
+      "section": "payoff",
+      "vo": "",
+      "say": "No, not yet. But even if it doesn't happen, I'm just honestly just kind of just grateful.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Piers: 'no, not yet'",
+        "source": "https://www.youtube.com/watch?v=PriV9nRPVu8",
+        "in": 572.3,
+        "out": 579.75,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.9,
+        "file": "assets/s08.mp4",
+        "focus": 0.733
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "block-2",
+      "vo": "Then trolls came for her looks. Her answer: the internet is so cruel.",
+      "text": "\"the internet is so cruel\"",
+      "visual": {
+        "type": "clip",
+        "query": "Pinkchyu TikTok sweater (face)",
+        "source": "https://www.tiktok.com/@pinkchyu/video/7688108893632728333",
+        "in": 2.0,
+        "out": 8.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s09.mp4",
+        "focus": 0.49
+      },
+      "sfx": null
+    },
+    {
+      "id": "s10",
+      "section": "block-2",
+      "vo": "",
+      "say": "It's probably a process.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Piers: 'it's probably a process'",
+        "source": "https://www.youtube.com/watch?v=PriV9nRPVu8",
+        "in": 635.7,
+        "out": 637.25,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.9,
+        "file": "assets/s10.mp4",
+        "focus": 0.739
+      },
+      "sfx": null
+    },
+    {
+      "id": "s11",
+      "section": "outro",
+      "vo": "So, did Drake play her, or is the house still coming?",
+      "text": "PLAYED or PATIENT?",
+      "visual": {
+        "type": "clip",
+        "query": "Pinkchyu TikTok 'Bro is that Drake' (loop to s01)",
+        "source": "https://www.tiktok.com/@pinkchyu/video/7686161577141193997",
+        "in": 0.0,
+        "out": 4.0,
+        "treatment": "zoom-punch",
+        "zoom": 1.25,
+        "anchor": "top",
+        "file": "assets/s11.mp4",
+        "focus": 0.498
+      },
+      "sfx": null
+    }
+  ]
+}

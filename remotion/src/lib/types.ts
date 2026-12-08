@@ -17,6 +17,8 @@ export type Visual = {
   volume?: number; // original clip audio volume (default 0 = muted under VO)
   focus?: number; // 0..1 horizontal subject position for 9:16 crops (tools/focus.py)
   zoom?: number; // extra static zoom for full-frame clips (e.g. 1.25) to push burned-in source text out of the caption zone
+  fit?: "width"; // show the whole clip at full frame width (no side crop, no zoom), black above/below
+  zoomX?: number; // 0..1 horizontal zoom origin (0 = keep left edge, 1 = keep right edge); default 0.5
   anchor?: "top" | "center" | "bottom"; // which edge stays fixed when zooming (top pushes bottom text down, bottom pushes it up)
   framing?: "fill" | "4:5" | "1:1"; // per-scene override of spec.framing (e.g. "fill" for the 0–3s hook)
 };

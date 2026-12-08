@@ -62,6 +62,15 @@ Lessons: the first Short to break the ~1.5K ceiling did it through **search**, n
 
 **Search playbook (2026-11-30):** Sophie Rain gets ~10x the YouTube-search interest of anyone else in the niche. Find question-style autocomplete queries and Trends breakouts that YouTube answers only with reposts or small channels. Make the title the query, name first. Workflow in research/2026-11-30_search-demand/report.md.
 
+## Shorts batch 4 results (checked 2026-12-08, search-led titles)
+| Short | Up | Views | Stayed | Last 48h | Search, last 48h |
+|---|---|---|---|---|---|
+| Why Did Breckie Hill and Jynxzi Break Up? | Dec 3 | **2.4K, climbing** | **70.3%** | 475 | 424 |
+| Why Sophie Rain Broke Up With NLE Choppa | Dec 1 | 2.3K | 63.4% | 51 | 40 |
+| Aishah Sofey's GT-R Was Stolen Live… | Dec 2 | 2.1K | 54.6% | 156 | 133 |
+| Camilla Araujo Was Player 067… | Dec 4 | 2.1K, flat | 58.3% | 44 | ~0 (feed only) |
+Lessons: 4 of 4 cleared 2K. Before this, 0 of 9 non-search Shorts did. **Evergreen question titles ("Why did X and Y break up?") keep earning from search. Titles built on a one-off news statement die with the news.** Opening with the title's answer ("They broke up at least three times") gave our first 70%+ stayed-to-watch. Subs are still ~0 (3 from 8.9K views). Chain storylines and set the Related video.
+
 ## Positioning (going forward)
 **ModelVault = the internet-fame channel.** It covers how creators, influencers and celebrities blew up, the viral moments, the drama, the money, the downfalls, and the AI models taking their jobs.
 

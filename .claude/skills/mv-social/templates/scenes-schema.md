@@ -24,6 +24,8 @@ This is the contract between scripting and editing. Remotion compositions will r
         "in": null, "out": null,       // trim points in seconds
         "treatment": "zoom-punch",     // ken-burns | zoom-punch | blur-bg-fill | split | shake | none
         "zoom": 1.3, "anchor": "top"   // optional (vertical clips): push burned-in source text/subs out of the caption zone (~y 1300–1440). top → text moves down into the Shorts UI zone; bottom → moves up (e.g. keep a comment card visible above captions)
+        "zoomX": 0.85,                  // optional: horizontal zoom origin (0 = keep left edge, 1 = keep right edge, default 0.5): zoom onto the subject when she is off-centre
+        "fit": "width",                 // optional (Shorts): show the WHOLE clip at full 1080 width, no side crop/zoom, sitting just above the hook text + captions (user prefers this for landscape footage, 2026-12-08). Pre-crop burned-in title boxes away first.
       },
       "sfx": "bass-hit",               // optional: whoosh | bass-hit | riser | record-scratch | ding | silence
       "poster": { "wiki": "Knives Out" },   // optional: only in a quick filmography run, poster slides in top-right.

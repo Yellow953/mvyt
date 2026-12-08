@@ -1,0 +1,230 @@
+{
+  "slug": "breckie-hill-livvy-dunne",
+  "format": "short",
+  "title": "Breckie Hill vs Livvy Dunne: Who Started It?",
+  "test": "search (autocomplete) · own-audio · chain from Breckie × N3on",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - C.B.P.D.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "C.B.P.D",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Breckie": "Brecky",
+    "Keoghan": "Kee-oh-gun",
+    "Livvy": "Livvy"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Breckie Hill versus Livvy Dunne. So who actually started it?",
+      "text": "WHO STARTED IT?",
+      "visual": {
+        "type": "clip",
+        "query": "Livvy's TikTok (Dec 2024, via Page Six), centre column",
+        "source": "https://www.youtube.com/watch?v=4wpy43EUXyU",
+        "in": 9.0,
+        "out": 12.5,
+        "treatment": "zoom-punch",
+        "file": "assets/s01.mp4",
+        "focus": 0.459
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "block",
+      "vo": "",
+      "say": "I wouldn't say there's drama. We're definitely not friends.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Hollywood Fix: 'definitely not friends'",
+        "source": "https://www.youtube.com/watch?v=nGvs-k829og",
+        "in": 29.4,
+        "out": 31.7,
+        "treatment": "none",
+        "volume": 0.95,
+        "fit": "width",
+        "file": "assets/s02.mp4",
+        "focus": 0.453
+      },
+      "sfx": null
+    },
+    {
+      "id": "s03",
+      "section": "block",
+      "vo": "In 2023, fans kept saying Breckie looked like Livvy.",
+      "text": "2023",
+      "visual": {
+        "type": "clip",
+        "query": "BFFs podcast, Breckie",
+        "source": "https://www.youtube.com/watch?v=BLbOLvdPWqk",
+        "in": 2100.0,
+        "out": 2104.5,
+        "treatment": "zoom-punch",
+        "file": "assets/s03.mp4",
+        "focus": 0.8
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s04",
+      "section": "block",
+      "vo": "",
+      "say": "And I think that's why she blocked me, because people just kept tagging her in my videos.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "BFFs: 'that's why she blocked me'",
+        "source": "https://www.youtube.com/watch?v=BLbOLvdPWqk",
+        "in": 2107.55,
+        "out": 2111.45,
+        "treatment": "none",
+        "volume": 0.95,
+        "focus": 0.8,
+        "file": "assets/s04.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "block",
+      "vo": "",
+      "say": "But I was blocked on like Snapchat, Instagram, TikTok, everything.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "BFFs: 'blocked on everything'",
+        "source": "https://www.youtube.com/watch?v=BLbOLvdPWqk",
+        "in": 2111.9,
+        "out": 2115.75,
+        "treatment": "none",
+        "volume": 0.95,
+        "file": "assets/s05.mp4",
+        "focus": 0.8
+      },
+      "sfx": null
+    },
+    {
+      "id": "s06",
+      "section": "block",
+      "vo": "",
+      "say": "So I made a video, and I was like, Livvy, why did you block me?",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "BFFs: 'Livvy, why did you block me?'",
+        "source": "https://www.youtube.com/watch?v=BLbOLvdPWqk",
+        "in": 2189.9,
+        "out": 2193.05,
+        "treatment": "none",
+        "volume": 0.95,
+        "file": "assets/s06.mp4",
+        "focus": 0.8
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "block",
+      "vo": "Then, December 2024. Breckie gets linked to Barry Keoghan. Livvy posts about who homewrecked his relationship. Breckie denied it.",
+      "text": "\"WHO HOMEWRECKED\"",
+      "visual": {
+        "type": "clip",
+        "query": "Livvy's TikTok (Dec 2024)",
+        "source": "https://www.youtube.com/watch?v=4wpy43EUXyU",
+        "in": 14.0,
+        "out": 22.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s07.mp4",
+        "focus": 0.461
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s08",
+      "section": "block",
+      "vo": "Now Livvy's on Fox's Baywatch. And Breckie?",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Baywatch (Fox) trailer end card, muted",
+        "source": "https://www.youtube.com/watch?v=zYbCqhKucvs",
+        "in": 180.3,
+        "out": 183.4,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "focus": 0.624,
+        "file": "assets/s08.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "block",
+      "vo": "",
+      "say": "I know there would probably be some controversy with Livvy being a part of the cast.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Hollywood Fix: 'I would love to be'",
+        "source": "https://www.youtube.com/watch?v=nGvs-k829og",
+        "in": 210.8,
+        "out": 216.75,
+        "treatment": "none",
+        "volume": 0.95,
+        "fit": "width",
+        "focus": 0.681,
+        "file": "assets/s09.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s10",
+      "section": "block",
+      "vo": "",
+      "say": "But she herself has never reached out. Just blocked me on everything.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Hollywood Fix: 'never reached out'",
+        "source": "https://www.youtube.com/watch?v=nGvs-k829og",
+        "in": 246.25,
+        "out": 249.7,
+        "treatment": "none",
+        "volume": 0.95,
+        "fit": "width",
+        "file": "assets/s10.mp4",
+        "focus": 0.346
+      },
+      "sfx": null
+    },
+    {
+      "id": "s11",
+      "section": "outro",
+      "vo": "Livvy has never told her side. So, who started it?",
+      "text": "WHO STARTED IT?",
+      "visual": {
+        "type": "clip",
+        "query": "Hollywood Fix: Breckie walking",
+        "source": "https://www.youtube.com/watch?v=nGvs-k829og",
+        "in": 250.0,
+        "out": 254.0,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s11.mp4",
+        "focus": 0.432
+      },
+      "sfx": null
+    }
+  ]
+}

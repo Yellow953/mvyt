@@ -1,0 +1,256 @@
+{
+  "slug": "breckie-hill-n3on-dating",
+  "format": "short",
+  "title": "Breckie Hill Is Dating N3on Now?",
+  "test": "search + news (TMZ Dec 7, no YouTube explainer) · sequel to breckie-hill-jynxzi-breakup (set as Related video) · own-audio format",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Lo-Fi 03.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "Lo-Fi 03",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "N3on": "Neon",
+    "Jynxzi": "Jinx-ee",
+    "Breckie": "Brecky",
+    "Phuket": "Poo-ket"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Breckie Hill is dating N3on now. She told TMZ herself.",
+      "text": "SHE'S DATING N3ON",
+      "visual": {
+        "type": "clip",
+        "query": "N3on Halloween party reunion (stream, fan Short)",
+        "source": "https://www.youtube.com/shorts/pCDWz2-z998",
+        "in": 0.0,
+        "out": 3.6,
+        "treatment": "zoom-punch",
+        "file": "assets/s01-w.mp4",
+        "focus": 0.389,
+        "fit": "width"
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "",
+      "say": "I was dating Jynxzi, you know this?",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Breckie to N3on at Halloween party",
+        "source": "https://www.youtube.com/shorts/Lo3vCiLQiHE",
+        "in": 0.0,
+        "out": 1.45,
+        "treatment": "none",
+        "volume": 0.9,
+        "focus": 0.609,
+        "cover": {
+          "source": "https://www.youtube.com/shorts/-6ImNw-3DfQ",
+          "in": 15.0,
+          "out": 16.6
+        },
+        "file": "assets/s02-w.mp4",
+        "fit": "width"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s03",
+      "section": "context",
+      "vo": "That was October, at his Halloween party. Their first time together in years.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Breckie and N3on face to face at Halloween party",
+        "source": "https://www.youtube.com/shorts/pCDWz2-z998",
+        "in": 3.0,
+        "out": 7.8,
+        "treatment": "zoom-punch",
+        "file": "assets/s03-w.mp4",
+        "fit": "width"
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s04",
+      "section": "block-1",
+      "vo": "",
+      "say": "I'm a new man.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "N3on: I'm a new man",
+        "source": "https://www.youtube.com/shorts/-6ImNw-3DfQ",
+        "in": 11.85,
+        "out": 12.75,
+        "treatment": "none",
+        "volume": 0.9,
+        "file": "assets/s04-w.mp4",
+        "focus": 0.541,
+        "fit": "width"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "block-1",
+      "vo": "",
+      "say": "I see your clips and I'm like, wow, he's a great guy.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Breckie: he's a great guy",
+        "source": "https://www.youtube.com/shorts/pCDWz2-z998",
+        "in": 9.4,
+        "out": 12.05,
+        "treatment": "none",
+        "volume": 0.9,
+        "file": "assets/s05-w.mp4",
+        "focus": 0.402,
+        "fit": "width"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s06",
+      "section": "turn",
+      "vo": "",
+      "say": "And I'm glad, you know, I think we should grow our friendship.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Breckie: grow our friendship (cheek kiss)",
+        "source": "https://www.youtube.com/shorts/pCDWz2-z998",
+        "in": 37.15,
+        "out": 40.35,
+        "treatment": "none",
+        "volume": 0.9,
+        "file": "assets/s06-w.mp4",
+        "focus": 0.383,
+        "fit": "width"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "block-2",
+      "vo": "A month later, she posts this.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Breckie TikTok Nov 28 'he's so lucky'",
+        "source": "https://www.tiktok.com/@breckiehill/video/7713340601814600973",
+        "in": 36.0,
+        "out": 39.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s07.mp4",
+        "focus": 0.56
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s08",
+      "section": "block-2",
+      "vo": "",
+      "say": "I thought I would share some things with you guys that I don't really care about as a chill girlfriend.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Breckie TikTok: chill girlfriend",
+        "source": "https://www.tiktok.com/@breckiehill/video/7713340601814600973",
+        "in": 0.0,
+        "out": 3.55,
+        "treatment": "none",
+        "volume": 0.9,
+        "file": "assets/s08.mp4",
+        "focus": 0.593,
+        "zoom": 1.2,
+        "anchor": "bottom"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "block-2",
+      "vo": "",
+      "say": "I also don't care if he has relationships with other women. I think his grandma and his mom are both very lovely women.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Breckie TikTok: grandma and mom joke",
+        "source": "https://www.tiktok.com/@breckiehill/video/7713340601814600973",
+        "in": 16.68,
+        "out": 22.45,
+        "treatment": "none",
+        "volume": 0.9,
+        "file": "assets/s09.mp4",
+        "focus": 0.561
+      },
+      "sfx": null
+    },
+    {
+      "id": "s10",
+      "section": "payoff",
+      "vo": "December seventh, it's official. Ten days in Thailand and Dubai, all live on stream.",
+      "text": "10 DAYS. ALL ON STREAM.",
+      "visual": {
+        "type": "clip",
+        "query": "Breckie TikTok Dec 5 (Angel Tree) face",
+        "source": "https://www.tiktok.com/@breckiehill/video/7715739257918197005",
+        "in": 40.0,
+        "out": 44.5,
+        "treatment": "zoom-punch",
+        "file": "assets/s10.mp4",
+        "focus": 0.588
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s11",
+      "section": "payoff",
+      "vo": "Her words: I genuinely have no idea how this ends.",
+      "text": "\"no idea how this ends\"",
+      "visual": {
+        "type": "clip",
+        "query": "Breckie TikTok Nov 29 face",
+        "source": "https://www.tiktok.com/@breckiehill/video/7713435920694873358",
+        "in": 0.0,
+        "out": 3.2,
+        "treatment": "zoom-punch",
+        "file": "assets/s11.mp4",
+        "focus": 0.62
+      },
+      "sfx": null
+    },
+    {
+      "id": "s12",
+      "section": "outro",
+      "vo": "Last time she dated a streamer, the stream won. So, is this love, or content?",
+      "text": "LOVE or CONTENT?",
+      "visual": {
+        "type": "clip",
+        "query": "N3on party reunion (loop to s01)",
+        "source": "https://www.youtube.com/shorts/pCDWz2-z998",
+        "in": 0.0,
+        "out": 4.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s12-w.mp4",
+        "focus": 0.366,
+        "fit": "width"
+      },
+      "sfx": null
+    }
+  ]
+}

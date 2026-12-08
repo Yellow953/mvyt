@@ -28,6 +28,11 @@ videos/_lib/sfx/
 # Research scratch (raw transcripts / thumbnails can be regenerated)
 research/**/transcripts/
 research/**/thumbnails/
+research/**/dl/
+research/**/*.jpg
+*.webm
+*.mkv
+*.m4a
 
 # Python
 __pycache__/

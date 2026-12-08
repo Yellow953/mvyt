@@ -1,0 +1,208 @@
+{
+  "slug": "alabama-barker-lash-artist",
+  "format": "short",
+  "title": "Did Alabama Barker Scam Her Lash Artist?",
+  "test": "search + news (TMZ Dec 7) · own-audio format",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - See Line Funk.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "See Line Funk",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Zelle": "Zell"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Did Alabama Barker scam her lash artist? Here's her side.",
+      "text": "$260 LASH BILL",
+      "visual": {
+        "type": "clip",
+        "query": "Alabama's TikTok response (via Skelotim, centre column)",
+        "source": "https://www.youtube.com/watch?v=nk5sD8kmsFI",
+        "in": 800.0,
+        "out": 803.6,
+        "treatment": "zoom-punch",
+        "file": "assets/s01.mp4",
+        "focus": 0.5
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "block",
+      "vo": "",
+      "say": "Why would I pay you when you guys only got 300,000 views off my face?",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Alabama: 'why would I pay you'",
+        "source": "https://www.youtube.com/watch?v=nk5sD8kmsFI",
+        "in": 816.15,
+        "out": 819.45,
+        "treatment": "none",
+        "volume": 0.95,
+        "file": "assets/s02.mp4",
+        "focus": 0.627
+      },
+      "sfx": null
+    },
+    {
+      "id": "s03",
+      "section": "block",
+      "vo": "A San Diego lash artist says she drove two and a half hours for a late night appointment, and never got paid.",
+      "text": "2.5 HR DRIVE",
+      "visual": {
+        "type": "clip",
+        "query": "Million Dollar Minks TikTok (Alabama's lashes)",
+        "source": "https://www.tiktok.com/@milliondollarminks/video/7714548398136806687",
+        "in": 0.0,
+        "out": 6.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s03.mp4",
+        "focus": 0.506,
+        "zoom": 1.3,
+        "anchor": "bottom"
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s04",
+      "section": "block",
+      "vo": "Alabama wanted the video down. Then came a two hundred sixty dollar invoice. Even the salon admits this:",
+      "text": "$260 INVOICE",
+      "visual": {
+        "type": "clip",
+        "query": "Alabama's TikTok: text receipts",
+        "source": "https://www.youtube.com/watch?v=nk5sD8kmsFI",
+        "in": 760.0,
+        "out": 766.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s04.mp4",
+        "focus": 0.5
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "block",
+      "vo": "",
+      "say": "My mistake was adding more extensions to compensate for the lack of natural lashes.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Salon: 'My mistake was…'",
+        "source": "https://www.tiktok.com/@milliondollarminks/video/7714548398136806687",
+        "in": 62.55,
+        "out": 68.1,
+        "treatment": "none",
+        "volume": 0.95,
+        "focus": 0.534,
+        "file": "assets/s05.mp4",
+        "zoom": 1.3,
+        "anchor": "bottom"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "block",
+      "vo": "",
+      "say": "Did I think I was getting my eyelashes done for free? No. Did I think I was gonna get approval of the video before it got posted? Yes.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Alabama: 'for free? No.'",
+        "source": "https://www.youtube.com/watch?v=nk5sD8kmsFI",
+        "in": 778.2,
+        "out": 782.6,
+        "treatment": "none",
+        "volume": 0.95,
+        "file": "assets/s07.mp4",
+        "focus": 0.752
+      },
+      "sfx": null
+    },
+    {
+      "id": "s08",
+      "section": "block",
+      "vo": "",
+      "say": "And then now you want payment? It doesn't make sense.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Alabama: 'now you want payment?'",
+        "source": "https://www.youtube.com/watch?v=nk5sD8kmsFI",
+        "in": 822.65,
+        "out": 825.75,
+        "treatment": "none",
+        "volume": 0.95,
+        "file": "assets/s08.mp4",
+        "focus": 0.706
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "block",
+      "vo": "",
+      "say": "But benefiting and playing victim, send me your Zelle.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Alabama: 'send me your Zelle'",
+        "source": "https://www.youtube.com/watch?v=nk5sD8kmsFI",
+        "in": 831.45,
+        "out": 833.4,
+        "treatment": "none",
+        "volume": 0.95,
+        "focus": 0.619,
+        "file": "assets/s09.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s10",
+      "section": "block",
+      "vo": "It's not the first time. A hairstylist says she owes him two thousand dollars.",
+      "text": "$2,000?",
+      "visual": {
+        "type": "clip",
+        "query": "Alabama's TikTok: face",
+        "source": "https://www.youtube.com/watch?v=nk5sD8kmsFI",
+        "in": 805.0,
+        "out": 809.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s10.mp4",
+        "focus": 0.76
+      },
+      "sfx": null
+    },
+    {
+      "id": "s11",
+      "section": "outro",
+      "vo": "She told TMZ nobody invoiced her. So, scam, or bad deal?",
+      "text": "SCAM or BAD DEAL?",
+      "visual": {
+        "type": "clip",
+        "query": "Alabama's TikTok (loop to s01)",
+        "source": "https://www.youtube.com/watch?v=nk5sD8kmsFI",
+        "in": 800.0,
+        "out": 804.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s11.mp4",
+        "focus": 0.5
+      },
+      "sfx": null
+    }
+  ]
+}

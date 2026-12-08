@@ -1,0 +1,225 @@
+{
+  "slug": "sky-bri-mpj-dating",
+  "format": "short",
+  "title": "Is Sky Bri Dating Michael Porter Jr.?",
+  "test": "search (autocomplete 'sky bri michael porter jr') · own-audio format · full-width podcast framing",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Lo-Fi 03.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "Lo-Fi 03",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Bri": "Bree",
+    "MPJ": "M P J",
+    "Steiny": "Stye-nee"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Is Sky Bri dating Michael Porter Junior? She told him this.",
+      "text": "IS SHE DATING MPJ?",
+      "visual": {
+        "type": "clip",
+        "query": "Curious Mike: Sky Bri single shot",
+        "source": "https://www.youtube.com/watch?v=7glfUXNObCo",
+        "in": 2176.0,
+        "out": 2180.6,
+        "treatment": "none",
+        "fit": "width",
+        "file": "assets/s01.mp4"
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "",
+      "say": "When you text me this morning asking about the time for the podcast,",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Curious Mike: 'when you text me this morning'",
+        "source": "https://www.youtube.com/watch?v=7glfUXNObCo",
+        "in": 2180.8,
+        "out": 2184.1,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "file": "assets/s02.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s03",
+      "section": "hook",
+      "vo": "",
+      "say": "that's the first time a guy texted my phone in the morning time in like, oh my god, like two months maybe.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Curious Mike: 'first time a guy texted my phone'",
+        "source": "https://www.youtube.com/watch?v=7glfUXNObCo",
+        "in": 2184.05,
+        "out": 2190.35,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "file": "assets/s03.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s04",
+      "section": "block-1",
+      "vo": "",
+      "say": "Well, Sky Bri's on the market. No, no, no.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Curious Mike: 'on the market' / 'no no no'",
+        "source": "https://www.youtube.com/watch?v=7glfUXNObCo",
+        "in": 2191.35,
+        "out": 2195.0,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "file": "assets/s04.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "block-2",
+      "vo": "Three days later, on Steiny's podcast, the DMs come up.",
+      "text": "THE DMs",
+      "visual": {
+        "type": "clip",
+        "query": "One Night with Steiny: Sky Bri + MPJ",
+        "source": "https://www.youtube.com/watch?v=RPmimNU2K-Y",
+        "in": 899.0,
+        "out": 905.0,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s05.mp4"
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s06",
+      "section": "block-2",
+      "vo": "",
+      "say": "There was a time in my life where I was sliding in DMs once in a while, so I'm like, I don't think I DMed her.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Steiny: MPJ 'I don't think I DMed her'",
+        "source": "https://www.youtube.com/watch?v=RPmimNU2K-Y",
+        "in": 916.1,
+        "out": 922.5,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "file": "assets/s06.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "block-2",
+      "vo": "",
+      "say": "No, you haven't. I checked.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Steiny: Sky 'No, you haven't. I checked.'",
+        "source": "https://www.youtube.com/watch?v=RPmimNU2K-Y",
+        "in": 922.6,
+        "out": 923.6,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "file": "assets/s07.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s08",
+      "section": "block-2",
+      "vo": "She checked. And she's not seeing anyone. Her words:",
+      "text": "SHE CHECKED",
+      "visual": {
+        "type": "clip",
+        "query": "Steiny: Sky Bri reaction",
+        "source": "https://www.youtube.com/watch?v=RPmimNU2K-Y",
+        "in": 904.0,
+        "out": 906.6,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s08.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "block-3",
+      "vo": "",
+      "say": "So this is the first time I've ever like truly been single.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Curious Mike: 'first time I've ever truly been single'",
+        "source": "https://www.youtube.com/watch?v=7glfUXNObCo",
+        "in": 2162.6,
+        "out": 2165.9,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "file": "assets/s09.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s10",
+      "section": "block-3",
+      "vo": "No dates, no photos. Just two podcasts and a lot of fan edits.",
+      "text": "NO CONFIRMATION",
+      "visual": {
+        "type": "clip",
+        "query": "Curious Mike two-shot",
+        "source": "https://www.youtube.com/watch?v=7glfUXNObCo",
+        "in": 2195.5,
+        "out": 2200.0,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s10.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s11",
+      "section": "outro",
+      "vo": "So, is MPJ shooting his shot, or is it just content?",
+      "text": "SHOOTING HIS SHOT?",
+      "visual": {
+        "type": "clip",
+        "query": "Curious Mike: Sky Bri single shot (loop to s01)",
+        "source": "https://www.youtube.com/watch?v=7glfUXNObCo",
+        "in": 2176.0,
+        "out": 2180.0,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s11.mp4"
+      },
+      "sfx": null
+    }
+  ]
+}

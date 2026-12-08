@@ -1,0 +1,241 @@
+{
+  "slug": "sky-bri-adin-tattoo",
+  "format": "short",
+  "title": "Did Sky Bri Really Remove Her Adin Ross Tattoo?",
+  "test": "search (rising 'sky bri adin ross tattoo') · own-audio · full-width",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Hip Hop 03.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "Hip Hop 03",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Bri": "Bree",
+    "Adin": "Ay-din",
+    "Braeden": "Bray-den"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "In 2022, Sky Bri got Adin Ross's name tattooed on her arm. Is it still there?",
+      "text": "ADIN'S NAME. FOREVER?",
+      "visual": {
+        "type": "clip",
+        "query": "Adin stream Oct 2022: Sky Bri + Adin two-shot",
+        "source": "https://www.youtube.com/watch?v=yN89b2vIlPc",
+        "in": 2.0,
+        "out": 6.5,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s01.mp4",
+        "focus": 0.2
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "block",
+      "vo": "",
+      "say": "Make sure you get me tatted on you, I'm never talking to you ever again. And she did it.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Adin: 'make sure you get me tatted on you'",
+        "source": "https://www.youtube.com/watch?v=LkHcEcxnXAg",
+        "in": 209.1,
+        "out": 212.5,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "focus": 0.431,
+        "file": "assets/s02.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s04",
+      "section": "block",
+      "vo": "",
+      "say": "And that's gonna be there forever. I'm never gonna get it covered.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Adin: 'gonna be there forever' / Sky: 'never gonna get it covered'",
+        "source": "https://www.youtube.com/watch?v=yN89b2vIlPc",
+        "in": 29.45,
+        "out": 34.3,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "cover": {
+          "source": "https://www.youtube.com/watch?v=yN89b2vIlPc",
+          "in": 0.6,
+          "out": 5.5
+        },
+        "file": "assets/s04.mp4",
+        "focus": 0.276
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "block",
+      "vo": "",
+      "say": "What if I just stopped talking to you? I'll still love you.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Adin: 'what if I stopped talking to you' / Sky: 'I'll still love you'",
+        "source": "https://www.youtube.com/watch?v=yN89b2vIlPc",
+        "in": 36.9,
+        "out": 40.4,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "file": "assets/s05.mp4",
+        "focus": 0.234
+      },
+      "sfx": null
+    },
+    {
+      "id": "s06",
+      "section": "block",
+      "vo": "But they never dated.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Adin reacting on stream",
+        "source": "https://www.youtube.com/watch?v=LkHcEcxnXAg",
+        "in": 58.0,
+        "out": 61.0,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s06.mp4",
+        "focus": 0.415
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "block",
+      "vo": "",
+      "say": "We're not in a relationship.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Adin: 'We're not in a relationship'",
+        "source": "https://www.youtube.com/watch?v=LkHcEcxnXAg",
+        "in": 80.2,
+        "out": 82.1,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "file": "assets/s07.mp4",
+        "focus": 0.376
+      },
+      "sfx": null
+    },
+    {
+      "id": "s08",
+      "section": "block",
+      "vo": "Then, in 2025:",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Braeden stream: Sky Bri",
+        "source": "https://x.com/BraedenUpdate/status/1959769669033934983",
+        "in": 0.0,
+        "out": 3.5,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s08.mp4",
+        "focus": 0.209
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s09",
+      "section": "block",
+      "vo": "",
+      "say": "How many tattoos do you have? I don't know how many tattoos I have, but I'm about to have two less.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Sky Bri: 'about to have two less'",
+        "source": "https://www.youtube.com/watch?v=MQgVY-FFt1M",
+        "in": 0.0,
+        "out": 6.95,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "file": "assets/s09.mp4",
+        "focus": 0.623
+      },
+      "sfx": null
+    },
+    {
+      "id": "s10",
+      "section": "block",
+      "vo": "Later that year:",
+      "text": "2 NAMES. GONE.",
+      "visual": {
+        "type": "clip",
+        "query": "Braeden stream: Sky Bri",
+        "source": "https://x.com/BraedenUpdate/status/1959769669033934983",
+        "in": 4.0,
+        "out": 6.0,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s10.mp4",
+        "focus": 0.161
+      },
+      "sfx": null
+    },
+    {
+      "id": "s11",
+      "section": "block",
+      "vo": "",
+      "say": "I've removed it. It is no longer. You had his name tatted? Yeah, a long time ago.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Sky Bri: 'I've removed it'",
+        "source": "https://x.com/BraedenUpdate/status/1959769669033934983",
+        "in": 13.35,
+        "out": 19.8,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.95,
+        "file": "assets/s11.mp4",
+        "focus": 0.164
+      },
+      "sfx": null
+    },
+    {
+      "id": "s12",
+      "section": "outro",
+      "vo": "She's never said why. So, regret, or just growing up?",
+      "text": "REGRET?",
+      "visual": {
+        "type": "clip",
+        "query": "Adin stream two-shot (loop to s01)",
+        "source": "https://www.youtube.com/watch?v=yN89b2vIlPc",
+        "in": 2.0,
+        "out": 6.0,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s12.mp4",
+        "focus": 0.2
+      },
+      "sfx": null
+    }
+  ]
+}
