@@ -1,0 +1,189 @@
+{
+  "slug": "briana-monique-gunna-split",
+  "format": "short",
+  "title": "Gunna Bought Her a G-Wagon. A Month Later She's Single",
+  "test": "search ('briana monique gunna breakup') · Briana-led · moving G-Wagon opener",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "pron": {
+    "Gunna": "Gunnah",
+    "Briana": "Bree-ana",
+    "Monique": "Moneek"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "A month ago, Gunna surprised her with a G-Wagon.",
+      "text": "SHE'S SINGLE?",
+      "visual": {
+        "type": "clip",
+        "query": "Briana in the driver's seat of the G-Wagon, smiling",
+        "source": "https://www.youtube.com/watch?v=5ujbnA_HQiw",
+        "in": 222.0,
+        "out": 227.5,
+        "treatment": "none",
+        "file": "assets/s01.mp4",
+        "focus": 0.515,
+        "zoom": 1.12,
+        "anchor": "top"
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "Now Briana Monique says she's single.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Briana's own OOTN short, close",
+        "source": "https://www.youtube.com/shorts/c2Zfy729Udo",
+        "in": 0.0,
+        "out": 3.5,
+        "treatment": "zoom-punch",
+        "file": "assets/s02.mp4",
+        "focus": 0.452
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s03",
+      "section": "build",
+      "vo": "For her thirtieth birthday, a Mercedes G 63 pulled up with a giant bow on top.",
+      "text": "30TH BIRTHDAY",
+      "visual": {
+        "type": "clip",
+        "query": "G-Wagon with bow arrives at the party",
+        "source": "https://www.youtube.com/watch?v=5ujbnA_HQiw",
+        "in": 185.5,
+        "out": 191.5,
+        "treatment": "none",
+        "file": "assets/s03.mp4",
+        "focus": 0.391,
+        "zoom": 1.12,
+        "anchor": "top"
+      },
+      "sfx": "ding"
+    },
+    {
+      "id": "s04",
+      "section": "build",
+      "vo": "She posed at the door like she'd just won.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Briana poses at the G-Wagon door",
+        "source": "https://www.youtube.com/watch?v=5ujbnA_HQiw",
+        "in": 203.0,
+        "out": 206.0,
+        "treatment": "none",
+        "zoom": 1.25,
+        "anchor": "top",
+        "file": "assets/s04.mp4",
+        "focus": 0.546
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "turn",
+      "vo": "Then, on December 7th, she posted: I had a man. I no longer do. End of story.",
+      "text": "\"I HAD A MAN\"",
+      "visual": {
+        "type": "clip",
+        "query": "Briana's TikTok selfie, purple light (crop out lyrics)",
+        "source": "https://www.youtube.com/watch?v=FH7vPLV9RhY",
+        "in": 255.3,
+        "out": 262.0,
+        "treatment": "none",
+        "zoom": 1.7,
+        "anchor": "top",
+        "file": "assets/s05.mp4",
+        "focus": 0.509
+      },
+      "sfx": "record-scratch"
+    },
+    {
+      "id": "s06",
+      "section": "turn",
+      "vo": "And she added: The streets called, and I let him answer.",
+      "text": "\"THE STREETS CALLED\"",
+      "visual": {
+        "type": "clip",
+        "query": "Briana close, Birkin short",
+        "source": "https://www.youtube.com/shorts/c2Zfy729Udo",
+        "in": 24.0,
+        "out": 29.5,
+        "treatment": "none",
+        "file": "assets/s06.mp4",
+        "focus": 0.386
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s07",
+      "section": "context",
+      "vo": "Fans read that as cheating. But neither of them has said what happened, and Gunna hasn't responded.",
+      "text": "NO STATEMENT",
+      "visual": {
+        "type": "clip",
+        "query": "Briana and Gunna at a private jet",
+        "source": "https://www.youtube.com/watch?v=FH7vPLV9RhY",
+        "in": 263.0,
+        "out": 270.5,
+        "treatment": "none",
+        "file": "assets/s07.mp4",
+        "focus": 0.429
+      },
+      "sfx": null
+    },
+    {
+      "id": "s08",
+      "section": "context",
+      "vo": "Fans have watched them since late 2024, when he posted her on her birthday.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Briana and Gunna at the jet, later",
+        "source": "https://www.youtube.com/watch?v=FH7vPLV9RhY",
+        "in": 275.0,
+        "out": 281.5,
+        "treatment": "none",
+        "file": "assets/s08.mp4",
+        "focus": 0.496
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "end",
+      "vo": "Now her caption says she's better by herself. Is it really over, or will he win her back?",
+      "text": "OVER?",
+      "visual": {
+        "type": "clip",
+        "query": "Briana in the G-Wagon, waving",
+        "source": "https://www.youtube.com/watch?v=5ujbnA_HQiw",
+        "in": 227.5,
+        "out": 233.5,
+        "treatment": "none",
+        "file": "assets/s09.mp4",
+        "focus": 0.548,
+        "zoom": 1.12,
+        "anchor": "top"
+      },
+      "sfx": null
+    }
+  ],
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - See Line Funk.mp3",
+    "mood": "sensual",
+    "volume": 0.16,
+    "title": "See Line Funk",
+    "artist": "Mixkit"
+  }
+}

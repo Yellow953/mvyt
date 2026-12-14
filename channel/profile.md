@@ -71,6 +71,22 @@ Lessons: the first Short to break the ~1.5K ceiling did it through **search**, n
 | Camilla Araujo Was Player 067… | Dec 4 | 2.1K, flat | 58.3% | 44 | ~0 (feed only) |
 Lessons: 4 of 4 cleared 2K. Before this, 0 of 9 non-search Shorts did. **Evergreen question titles ("Why did X and Y break up?") keep earning from search. Titles built on a one-off news statement die with the news.** Opening with the title's answer ("They broke up at least three times") gave our first 70%+ stayed-to-watch. Subs are still ~0 (3 from 8.9K views). Chain storylines and set the Related video.
 
+## Shorts batch 5 results (checked 2026-12-14, since published)
+| Short | Up | Views | Stayed | Traffic (48h) | Opening shot | Seed |
+|---|---|---|---|---|---|---|
+| Breckie Hill Is Dating N3on Now? | Dec 8 | **2.8K, climbing** (448 in 48h) | **67.1%** | **search 78%** | native vertical Shorts clip | Men 25–34, US 28% |
+| Did Drake Actually Buy Pinkchyu's Mom a House? | Dec 10 | **2.5K, climbing** (352 in 48h) | **67.0%** | **search 59%** / feed 20% | her own vertical TikTok | Men 25–34, US 24% |
+| Breckie Hill vs Livvy Dunne: Who Started It? | Dec 12 | 1.3K, flat after day 1 | 39.6% | feed 83% / search 13% | landscape repost in a centre column | US 16%, India 13% |
+| Did Alabama Barker Scam Her Lash Artist? | Dec 9 | 1.2K, below typical (37 in 48h) | **33.1%** (worst ever) | feed 43% / search 35% | reaction-channel repost in a centre column | Women 13–17, US 22% |
+| Is Sky Bri Dating Michael Porter Jr.? | Dec 11 | 978, below typical | 46.0% | feed 88% / search 8% | landscape podcast frame | Men 25–34, US 40% |
+Not in the screenshots: Sky Bri tattoo and Alix Earle × Zack Bia.
+
+Lessons:
+1. **Search still decides the winners.** Both 2.5K+ Shorts got most of their traffic from search on a fresh news question with no YouTube supply (Breckie × N3on: zero explainers; Pinkchyu: thin). "X vs Y: who started it" and "Is Sky Bri dating MPJ" got almost no search and died on the feed like the pre-search Shorts.
+2. **The opening shot matters as much as the title.** The two winners opened on native vertical clips of her (67% stayed). The three losers opened on landscape podcast or reaction footage shown small in a centre column (33–46%). New rule: the 0–3s shot must be full-screen vertical footage of her. Never a podcast frame or a repost of a reaction channel.
+3. Alabama Barker pulled women 13–17. Kardashian-adjacent topics attract a different audience from ours.
+4. Subs are still ~0–1 per Short. Storyline chains (Breckie: Jynxzi → N3on) are the only thing lifting views over time, so keep them going.
+
 ## Positioning (going forward)
 **ModelVault = the internet-fame channel.** It covers how creators, influencers and celebrities blew up, the viral moments, the drama, the money, the downfalls, and the AI models taking their jobs.
 

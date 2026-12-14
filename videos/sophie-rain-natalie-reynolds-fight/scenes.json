@@ -1,0 +1,187 @@
+{
+  "slug": "sophie-rain-natalie-reynolds-fight",
+  "format": "short",
+  "title": "Did Sophie Rain and Natalie Reynolds Really Fight?",
+  "test": "search ('sophie rain fight' = #2 autocomplete on the niche's #1 search name) · native vertical receipt opener",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - C.B.P.D.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "C.B.P.D",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Serrano": "Seh-rah-no"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Sophie Rain got shoved to the floor at a boxing press conference.",
+      "text": "DID THEY REALLY FIGHT?",
+      "visual": {
+        "type": "clip",
+        "query": "IFN: face-off turns physical, Sophie shoved to the floor",
+        "source": "https://x.com/IfnBoxing/status/2090230207076614573",
+        "in": 4.8,
+        "out": 8.7,
+        "treatment": "none",
+        "file": "assets/s01.mp4",
+        "focus": 0.349
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "By Natalie Reynolds. Security had to jump in.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "IFN: security pile-up",
+        "source": "https://x.com/IfnBoxing/status/2090230207076614573",
+        "in": 8.7,
+        "out": 11.9,
+        "treatment": "zoom-punch",
+        "file": "assets/s02.mp4",
+        "focus": 0.473
+      },
+      "sfx": null
+    },
+    {
+      "id": "s03",
+      "section": "context",
+      "vo": "Seconds earlier, they were nose to nose. Some fans swear they kissed.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "IFN: nose to nose",
+        "source": "https://x.com/IfnBoxing/status/2090230207076614573",
+        "in": 0.5,
+        "out": 4.8,
+        "treatment": "none",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s03.mp4",
+        "focus": 0.548
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s04",
+      "section": "turn",
+      "vo": "But here's the thing. Neither of them was fighting.",
+      "text": "NEITHER WAS FIGHTING",
+      "visual": {
+        "type": "clip",
+        "query": "Serrano v Manzur highlights: TikTok LIVE ropes (muted)",
+        "source": "https://www.youtube.com/watch?v=lh6IMx1ndzU",
+        "in": 13.0,
+        "out": 16.6,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s04.mp4",
+        "focus": 0.902
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s04b",
+      "section": "turn",
+      "vo": "The fight was Amanda Serrano's title defense, free on TikTok Live.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Serrano v Manzur highlights: in-ring (muted)",
+        "source": "https://www.youtube.com/watch?v=lh6IMx1ndzU",
+        "in": 40.0,
+        "out": 44.2,
+        "treatment": "none",
+        "fit": "width",
+        "file": "assets/s04b.mp4",
+        "focus": 0.585
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "block-1",
+      "vo": "Jake Paul's promotion personally called them both in, to hype fight week.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "MVP TikTok: first face-off, flexing (crop out burned caption)",
+        "source": "https://www.tiktok.com/@mostvaluablepromotions/video/7676238157360205069",
+        "in": 6.0,
+        "out": 10.5,
+        "treatment": "none",
+        "zoom": 1.5,
+        "anchor": "top",
+        "file": "assets/s05.mp4",
+        "focus": 0.707
+      },
+      "sfx": null
+    },
+    {
+      "id": "s06",
+      "section": "block-1",
+      "vo": "Their own promo said it: what started as a joke became real.",
+      "text": "\"started as a joke\"",
+      "visual": {
+        "type": "clip",
+        "query": "MVP TikTok: posing (crop out burned caption)",
+        "source": "https://www.tiktok.com/@mostvaluablepromotions/video/7676238157360205069",
+        "in": 13.6,
+        "out": 17.8,
+        "treatment": "none",
+        "zoom": 1.5,
+        "anchor": "top",
+        "file": "assets/s06.mp4",
+        "focus": 0.55
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "payoff",
+      "vo": "But Sophie getting back up and charging at her? That part didn't look like a joke.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "IFN: Sophie charges back",
+        "source": "https://x.com/IfnBoxing/status/2090230207076614573",
+        "in": 13.4,
+        "out": 17.9,
+        "treatment": "zoom-punch",
+        "file": "assets/s07.mp4",
+        "focus": 0.536
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s08",
+      "section": "outro",
+      "vo": "So, real beef, or the best promo of fight week?",
+      "text": "BEEF or PROMO?",
+      "visual": {
+        "type": "clip",
+        "query": "IFN: nose to nose into the shove (loop to s01)",
+        "source": "https://x.com/IfnBoxing/status/2090230207076614573",
+        "in": 1.5,
+        "out": 4.8,
+        "treatment": "none",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s08.mp4",
+        "focus": 0.695
+      },
+      "sfx": null
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "slug": "katseye-manon-coming-back",
+  "format": "short",
+  "title": "Is Manon Coming Back to KATSEYE?",
+  "test": "search (autocomplete 'is manon bannerman coming back to katseye') + news peg (Sophia's Jan 24 return) · native vertical opener · KATSEYE music muted",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Pop 08.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "Pop 08",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "KATSEYE": "Cat's Eye",
+    "Manon": "Mah-non",
+    "Weverse": "We-verse",
+    "Coachella": "Coach-ella",
+    "Mumbai": "Mum-bye"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Sophia is coming back to KATSEYE in January.",
+      "text": "IS MANON COMING BACK?",
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok: Manon solo, bridal veil ('when you left i lost a part of me')",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7566750643617025293",
+        "in": 6.0,
+        "out": 8.8,
+        "treatment": "none",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s01.mp4",
+        "focus": 0.596
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "Manon? Not a word.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok: Manon solo, red top ('i said throw it back')",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7544795037226257677",
+        "in": 0.0,
+        "out": 2.2,
+        "treatment": "none",
+        "zoom": 1.4,
+        "anchor": "top",
+        "file": "assets/s02.mp4",
+        "focus": 0.52
+      },
+      "sfx": null
+    },
+    {
+      "id": "s03",
+      "section": "context",
+      "vo": "Sophia's first show back is January twenty-fourth, in Mumbai.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok: Sophia solo ('nobody's better by your side')",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7607508405175225613",
+        "in": 1.0,
+        "out": 4.6,
+        "treatment": "zoom-punch",
+        "zoom": 1.4,
+        "anchor": "top",
+        "file": "assets/s03.mp4",
+        "focus": 0.481
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s04",
+      "section": "context",
+      "vo": "",
+      "say": "Manon has been on hiatus and we love her so much.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "ET / Zane Lowe: Sophia on Manon",
+        "source": "https://www.youtube.com/watch?v=YGs9LAosi9A",
+        "in": 0.0,
+        "out": 3.4,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.9,
+        "file": "assets/s04.mp4",
+        "focus": 0.494
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "block-1",
+      "vo": "Manon has been out since February. The label said health. She posted: I'm healthy, I'm okay.",
+      "text": "\"I'm healthy, I'm okay\"",
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok: Manon solo, braids ('broom broom')",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7538130747761216799",
+        "in": 0.0,
+        "out": 6.0,
+        "treatment": "zoom-punch",
+        "zoom": 1.05,
+        "anchor": "top",
+        "file": "assets/s05.mp4",
+        "focus": 0.462
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s06",
+      "section": "block-1",
+      "vo": "Then, positive conversations with the label. A comeback, right?",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok: Manon talking ('our real accents')",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7551445309134507295",
+        "in": 0.0,
+        "out": 3.8,
+        "treatment": "none",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s06.mp4",
+        "focus": 0.208
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "turn",
+      "vo": "But Coachella happens without her. She's reportedly there, as a fan.",
+      "text": "COACHELLA, WITHOUT HER",
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE PINKY UP Coachella 2026 W1 (official, muted, wide crowd shot)",
+        "source": "https://www.youtube.com/watch?v=3GCVuKFW56g",
+        "in": 0.5,
+        "out": 3.6,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s07.mp4",
+        "focus": 0.324
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s08",
+      "section": "turn",
+      "vo": "Around then, she deletes KATSEYE from her bio. A source tells Us Weekly she's not coming back.",
+      "text": "SOURCE: \"NOT RETURNING\"",
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok: Manon solo, red top (later beat)",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7544795037226257677",
+        "in": 2.4,
+        "out": 7.4,
+        "treatment": "zoom-punch",
+        "zoom": 1.4,
+        "anchor": "top",
+        "file": "assets/s08.mp4",
+        "focus": 0.599
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "block-2",
+      "vo": "",
+      "say": "She's our sister forever.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "ET / Zane Lowe: Lara 'she's our sister forever'",
+        "source": "https://www.youtube.com/watch?v=YGs9LAosi9A",
+        "in": 64.82,
+        "out": 66.2,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 0.9,
+        "file": "assets/s09.mp4",
+        "cover": {
+          "in": 63.1,
+          "out": 64.6
+        },
+        "focus": 0.474
+      },
+      "sfx": null
+    },
+    {
+      "id": "s10",
+      "section": "payoff",
+      "vo": "The new EP drops with five members. Then in November, Manon posts two words.",
+      "text": "\"hi friends\"",
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok: Manon veil (mid)",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7566750643617025293",
+        "in": 10.0,
+        "out": 15.5,
+        "treatment": "zoom-punch",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s10.mp4",
+        "focus": 0.169
+      },
+      "sfx": null
+    },
+    {
+      "id": "s11",
+      "section": "outro",
+      "vo": "So is that a goodbye, or the start of a comeback?",
+      "text": "GOODBYE or COMEBACK?",
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok: Manon veil (loop to s01)",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7566750643617025293",
+        "in": 6.0,
+        "out": 10.0,
+        "treatment": "zoom-punch",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s11.mp4",
+        "focus": 0.503
+      },
+      "sfx": null
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "slug": "sophie-rain-jshock-dating",
+  "format": "short",
+  "title": "Is Sophie Rain Dating JShock?",
+  "test": "search ('is jshock dating sophie rain' autocomplete) · native vertical e-date opener · kind framing (no jokes about him)",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "pron": {
+    "JShock": "Jay-Shock",
+    "Lacy's": "Lacy's"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Is Sophie Rain dating JShock? She picked him over twenty other streamers.",
+      "text": "IS SHE DATING HIM?",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie on her stream (clean face shot)",
+        "source": "https://www.tiktok.com/@streamclipzn/video/7674806850591673613",
+        "in": 14.9,
+        "out": 21.5,
+        "treatment": "none",
+        "zoom": 2.2,
+        "anchor": "top",
+        "file": "assets/s01.mp4",
+        "focus": 0.3
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "",
+      "say": "I'm gonna have to say JShock.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Sophie names the winner",
+        "source": "https://www.youtube.com/shorts/D0m47zcsMAM",
+        "in": 7.15,
+        "out": 9.1,
+        "treatment": "none",
+        "volume": 1.0,
+        "file": "assets/s02.mp4",
+        "focus": 0.466
+      },
+      "sfx": null
+    },
+    {
+      "id": "s03",
+      "section": "context",
+      "vo": "It was Lacy's e-date contest. Then she said this.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "e-date result, Sophie panel",
+        "source": "https://www.youtube.com/shorts/rCjrsBpyDpI",
+        "in": 16.6,
+        "out": 21.0,
+        "treatment": "zoom-punch",
+        "file": "assets/s03.mp4",
+        "focus": 0.542
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s04",
+      "section": "context",
+      "vo": "",
+      "say": "He's very genuine. I miss him. I really want to get back.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Sophie: I miss him, want to get back",
+        "source": "https://www.youtube.com/shorts/D0m47zcsMAM",
+        "in": 12.15,
+        "out": 15.65,
+        "treatment": "none",
+        "volume": 1.0,
+        "cover": {
+          "source": "https://www.tiktok.com/@streamclipzn/video/7674806850591673613",
+          "in": 21.6,
+          "out": 25.2
+        },
+        "zoom": 2.2,
+        "anchor": "top",
+        "file": "assets/s04.mp4",
+        "focus": 0.522
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "context",
+      "vo": "",
+      "say": "That's my ex-boyfriend. We used to date.",
+      "text": "\"MY EX\"",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie on stream: that's my ex-boyfriend",
+        "source": "https://www.tiktok.com/@streamclipzn/video/7674806850591673613",
+        "in": 2.95,
+        "out": 4.8,
+        "treatment": "none",
+        "zoom": 2.2,
+        "anchor": "top",
+        "volume": 1.0,
+        "focus": 0.285,
+        "file": "assets/s05.mp4"
+      },
+      "sfx": null
+    },
+    {
+      "id": "s06",
+      "section": "twist",
+      "vo": "But the date stream let something slip.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Nick Live date stream: Sophie arrives at the house",
+        "source": "https://www.youtube.com/watch?v=B3eOJzqr7qY",
+        "in": 2370.3,
+        "out": 2375.0,
+        "treatment": "none",
+        "fit": "width",
+        "file": "assets/s06.mp4",
+        "focus": 0.485
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s07",
+      "section": "twist",
+      "vo": "This was the first time they had ever met in person.",
+      "text": "FIRST TIME MEETING",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie meets JShock with roses",
+        "source": "https://www.youtube.com/watch?v=B3eOJzqr7qY",
+        "in": 2401.4,
+        "out": 2405.4,
+        "treatment": "none",
+        "fit": "width",
+        "file": "assets/s07.mp4",
+        "focus": 0.741
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s08",
+      "section": "turn",
+      "vo": "So the ex thing? A bit they both played along with.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Sophie laughing on stream",
+        "source": "https://www.tiktok.com/@streamclipzn/video/7674806850591673613",
+        "in": 24.0,
+        "out": 28.5,
+        "treatment": "none",
+        "zoom": 2.2,
+        "anchor": "top",
+        "file": "assets/s08.mp4",
+        "focus": 0.544
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "turn",
+      "vo": "And the date itself was sweet. Roses, dinner, even a live band.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "date stream: roses handoff",
+        "source": "https://www.youtube.com/watch?v=B3eOJzqr7qY",
+        "in": 2394.0,
+        "out": 2398.8,
+        "treatment": "none",
+        "fit": "width",
+        "file": "assets/s09.mp4",
+        "focus": 0.534
+      },
+      "sfx": null
+    },
+    {
+      "id": "s11",
+      "section": "turn",
+      "vo": "",
+      "say": "I was a little nervous at first, not gonna lie, but as soon as we sat down, it all just went away.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Sophie at dinner: nervous at first",
+        "source": "https://www.youtube.com/watch?v=B3eOJzqr7qY",
+        "in": 5350.65,
+        "out": 5355.4,
+        "treatment": "none",
+        "fit": "width",
+        "volume": 1.0,
+        "file": "assets/s11.mp4",
+        "focus": 0.555
+      },
+      "sfx": null
+    },
+    {
+      "id": "s12",
+      "section": "now",
+      "vo": "He says he could see himself dating her. Other streamers say it's just content.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "dinner table wide, Sophie + JShock",
+        "source": "https://www.youtube.com/watch?v=B3eOJzqr7qY",
+        "in": 5310.0,
+        "out": 5316.5,
+        "treatment": "none",
+        "fit": "width",
+        "file": "assets/s12.mp4",
+        "focus": 0.414
+      },
+      "sfx": null
+    },
+    {
+      "id": "s13",
+      "section": "end",
+      "vo": "She's never called him her boyfriend. But she did pick him. Sweet bit, or something real?",
+      "text": "BIT OR REAL?",
+      "visual": {
+        "type": "clip",
+        "query": "Sophie walks through the house, smiling",
+        "source": "https://www.youtube.com/watch?v=B3eOJzqr7qY",
+        "in": 2385.3,
+        "out": 2393.5,
+        "treatment": "none",
+        "fit": "width",
+        "file": "assets/s13.mp4",
+        "focus": 0.299
+      },
+      "sfx": null
+    }
+  ],
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Pop 08.mp3",
+    "mood": "sensual",
+    "volume": 0.16,
+    "title": "Pop 08",
+    "artist": "Mixkit"
+  }
+}

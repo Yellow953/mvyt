@@ -1,0 +1,212 @@
+{
+  "slug": "what-is-katseye",
+  "format": "short",
+  "title": "What Is KATSEYE?",
+  "test": "search (evergreen 'what is katseye' / 'who is katseye'; supply is long-form only) + Spotify Wrapped peg · native vertical opener · music muted",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Give It To Me Baby.mp3",
+    "mood": "sensual",
+    "volume": 0.2,
+    "title": "Give It To Me Baby",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "KATSEYE": "Cat's Eye",
+    "Gnarly": "Narly",
+    "BTS": "B T S"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "What is KATSEYE?",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok 'gameboy x agora hills' (face close, then group)",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7583409359502183735",
+        "in": 0.0,
+        "out": 2.2,
+        "treatment": "none",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s01.mp4",
+        "focus": 0.491
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "Spotify just named them its first ever Global Breakthrough Artist.",
+      "text": "GLOBAL BREAKTHROUGH ARTIST",
+      "visual": {
+        "type": "clip",
+        "query": "Spotify Wrapped 2026 KATSEYE: mirror group shot (muted)",
+        "source": "https://www.youtube.com/watch?v=HvkNKcDx-XU",
+        "in": 41.0,
+        "out": 44.4,
+        "treatment": "none",
+        "fit": "width",
+        "file": "assets/s02.mp4",
+        "focus": 0.575
+      },
+      "sfx": null
+    },
+    {
+      "id": "s03",
+      "section": "context",
+      "vo": "It started with a hundred and twenty thousand auditions.",
+      "text": "120,000 AUDITIONS",
+      "visual": {
+        "type": "clip",
+        "query": "Pop Star Academy trailer: '120,000 auditioned' card + rehearsal",
+        "source": "https://www.youtube.com/watch?v=B7eSStth_v0",
+        "in": 16.6,
+        "out": 19.6,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s03.mp4",
+        "focus": 0.639
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s04",
+      "section": "context",
+      "vo": "Twenty girls. A boot camp in LA. Netflix filmed all of it.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Pop Star Academy trailer: dance rehearsal",
+        "source": "https://www.youtube.com/watch?v=B7eSStth_v0",
+        "in": 0.5,
+        "out": 3.8,
+        "treatment": "none",
+        "fit": "width",
+        "file": "assets/s04.mp4",
+        "focus": 0.514
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "block-1",
+      "vo": "Six made the group. From the US, the Philippines, Switzerland and Korea, signed by the company behind BTS.",
+      "text": "6 MEMBERS",
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok 'every picture of me is oh my god it's her' (members, face close)",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7591552770818231582",
+        "in": 4.5,
+        "out": 12.4,
+        "treatment": "none",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s05.mp4",
+        "focus": 0.481
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s06",
+      "section": "turn",
+      "vo": "Then came Gnarly. Half the internet called it genius. The other half called it a joke.",
+      "text": "GENIUS or JOKE?",
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok 'Gnarly chan' (Gnarly dance)",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7531451024230354207",
+        "in": 0.5,
+        "out": 5.5,
+        "treatment": "zoom-punch",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s06.mp4",
+        "focus": 0.785
+      },
+      "sfx": null
+    },
+    {
+      "id": "s07",
+      "section": "block-2",
+      "vo": "Then a viral Gap ad. Two Grammy nominations. Coachella.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Gap 'Better in Denim' ad (official, muted)",
+        "source": "https://www.youtube.com/watch?v=IwzF26o0AuU",
+        "in": 2.0,
+        "out": 5.6,
+        "treatment": "zoom-punch",
+        "fit": "width",
+        "file": "assets/s07.mp4",
+        "focus": 0.506
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s08",
+      "section": "payoff",
+      "vo": "And this year, more than three billion streams on Spotify alone.",
+      "text": "3 BILLION+ STREAMS",
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok 'gameboy' (group section)",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7583409359502183735",
+        "in": 9.0,
+        "out": 13.2,
+        "treatment": "zoom-punch",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s08.mp4",
+        "focus": 0.522
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "payoff",
+      "vo": "Even with two members on a break.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok: Manon veil",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7566750643617025293",
+        "in": 6.0,
+        "out": 8.4,
+        "treatment": "none",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s09.mp4",
+        "focus": 0.296
+      },
+      "sfx": null
+    },
+    {
+      "id": "s10",
+      "section": "outro",
+      "vo": "So is KATSEYE K-pop, or not?",
+      "text": "K-POP or NOT?",
+      "visual": {
+        "type": "clip",
+        "query": "KATSEYE TikTok 'gameboy' (loop to s01)",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7583409359502183735",
+        "in": 0.0,
+        "out": 3.0,
+        "treatment": "zoom-punch",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s10.mp4",
+        "focus": 0.495
+      },
+      "sfx": null
+    }
+  ]
+}

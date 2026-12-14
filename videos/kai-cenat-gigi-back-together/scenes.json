@@ -1,0 +1,187 @@
+{
+  "slug": "kai-cenat-gigi-back-together",
+  "format": "short",
+  "title": "Are Kai Cenat and Gigi Back Together?",
+  "test": "search ('is kai cenat and gigi back together' autocomplete) · Gigi-led · moving couple selfie opener",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "pron": {
+    "Cenat": "Seh-nat",
+    "Gigi": "Jee-jee",
+    "Akademiks": "Academics",
+    "Carti": "Car-tee"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "A year ago, Kai Cenat said he'd never be in a relationship again.",
+      "text": "BACK TOGETHER?",
+      "visual": {
+        "type": "clip",
+        "query": "Gigi vertical clip, white top",
+        "source": "https://www.youtube.com/watch?v=1cWOh3BEKgw",
+        "in": 112.2,
+        "out": 117.0,
+        "treatment": "none",
+        "file": "assets/s01.mp4",
+        "focus": 0.524
+      },
+      "sfx": "bass-hit"
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "So why does his ex, Gigi, keep showing up?",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Gigi vertical clip, curly hair",
+        "source": "https://www.youtube.com/watch?v=1cWOh3BEKgw",
+        "in": 130.2,
+        "out": 134.6,
+        "treatment": "zoom-punch",
+        "file": "assets/s02.mp4",
+        "focus": 0.482
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s03",
+      "section": "context",
+      "vo": "Quick rewind. Last December, Kai posted that he was single.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Kai + Gigi selfie (when they were together)",
+        "source": "https://www.youtube.com/watch?v=1cWOh3BEKgw",
+        "in": 158.2,
+        "out": 163.5,
+        "treatment": "none",
+        "file": "assets/s03.mp4",
+        "focus": 0.22
+      },
+      "sfx": null
+    },
+    {
+      "id": "s04",
+      "section": "context",
+      "vo": "Fans blamed her with cheating rumors. She denied every one.",
+      "text": "\"I'VE NEVER CHEATED\"",
+      "visual": {
+        "type": "clip",
+        "query": "Gigi's own vlog (Dec 5 2026), talking to camera in the car",
+        "source": "https://www.youtube.com/watch?v=NRJDZ_Z_lcU",
+        "in": 10.0,
+        "out": 15.0,
+        "treatment": "none",
+        "file": "assets/s04.mp4",
+        "focus": 0.819
+      },
+      "sfx": null
+    },
+    {
+      "id": "s05",
+      "section": "context",
+      "vo": "In July, Kai apologized on stream, saying he should have defended her.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "couple photo, Kai hugging Gigi",
+        "source": "https://www.youtube.com/watch?v=1cWOh3BEKgw",
+        "in": 119.6,
+        "out": 125.4,
+        "treatment": "zoom-punch",
+        "file": "assets/s05.mp4",
+        "focus": 0.349
+      },
+      "sfx": null
+    },
+    {
+      "id": "s06",
+      "section": "turn",
+      "vo": "Then in September, Gigi showed up at his first fashion show.",
+      "text": "FRONT ROW",
+      "visual": {
+        "type": "clip",
+        "query": "Gigi walking in at the Vivet show venue",
+        "source": "https://www.youtube.com/watch?v=1cWOh3BEKgw",
+        "in": 150.3,
+        "out": 155.6,
+        "treatment": "none",
+        "file": "assets/s06.mp4",
+        "focus": 0.534
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "s07",
+      "section": "turn",
+      "vo": "",
+      "say": "Gigi's single, I'm single. Whatever we decide to do is up, it's our business. It's none of y'all business, bro.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Kai on stream after the Vivet show (audio) under couple mirror selfie",
+        "source": "https://www.youtube.com/watch?v=nkXC-6Szt34",
+        "in": 14.45,
+        "out": 19.5,
+        "treatment": "none",
+        "volume": 1.0,
+        "cover": {
+          "source": "https://www.youtube.com/watch?v=1cWOh3BEKgw",
+          "in": 138.3,
+          "out": 143.8
+        },
+        "file": "assets/s07.mp4",
+        "focus": 0.475
+      },
+      "sfx": null
+    },
+    {
+      "id": "s09",
+      "section": "now",
+      "vo": "And last week, DJ Akademiks was giving Gigi advice like she's already back.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Gigi's own vlog, Dec 5",
+        "source": "https://www.youtube.com/watch?v=NRJDZ_Z_lcU",
+        "in": 40.0,
+        "out": 45.5,
+        "treatment": "none",
+        "file": "assets/s09.mp4",
+        "focus": 0.461
+      },
+      "sfx": null
+    },
+    {
+      "id": "s10",
+      "section": "end",
+      "vo": "Neither of them has said it. But she keeps showing up. Back together, or just support?",
+      "text": "OFFICIAL?",
+      "visual": {
+        "type": "clip",
+        "query": "Gigi's own vlog, Dec 5, car",
+        "source": "https://www.youtube.com/watch?v=NRJDZ_Z_lcU",
+        "in": 62.0,
+        "out": 68.0,
+        "treatment": "none",
+        "file": "assets/s10.mp4",
+        "focus": 0.457
+      },
+      "sfx": null
+    }
+  ],
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Romantic 01.mp3",
+    "mood": "sensual",
+    "volume": 0.16,
+    "title": "Romantic 01",
+    "artist": "Mixkit"
+  }
+}
