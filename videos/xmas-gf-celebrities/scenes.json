@@ -1,0 +1,249 @@
+{
+  "slug": "xmas-gf-celebrities",
+  "format": "short",
+  "title": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+  "test": "Christmas GF series 3/5 · pick-one showcase · mixed vertical TikTok + YouTube (landscape at full width)",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Give It To Me Baby.mp3",
+    "mood": "sensual",
+    "volume": 0.16,
+    "title": "Give It To Me Baby",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "McRae": "Mac-Ray",
+    "Rodrigo": "Rod-ree-go"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Santa's giving you one of these girls as your girlfriend.",
+      "text": "SANTA GIVES YOU ONE 🎁",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.youtube.com/watch?v=Bqb9mMULcGI",
+        "in": 0.3,
+        "out": 3.2,
+        "treatment": "zoom-punch",
+        "zoom": 1.15,
+        "anchor": "top",
+        "file": "assets/s01.mp4",
+        "focus": 0.466
+      },
+      "sfx": "bass-hit",
+      "est_sec": 4.0
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "But only one. Choose carefully.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.tiktok.com/@tatemcrae/video/7697301244750073102",
+        "in": 7.6,
+        "out": 10.6,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s02.mp4",
+        "focus": 0.461
+      },
+      "sfx": null,
+      "est_sec": 2.0
+    },
+    {
+      "id": "s03",
+      "section": "block",
+      "vo": "Sabrina Carpenter. She'd sing you a Christmas song.",
+      "text": "1. SABRINA",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.tiktok.com/@sabrinacarpenter/video/7630598100070976782",
+        "in": 1.9,
+        "out": 5.0,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s03.mp4",
+        "focus": 0.463
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    },
+    {
+      "id": "s04",
+      "section": "block",
+      "vo": "Then roast your Christmas sweater.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.tiktok.com/@sabrinacarpenter/video/7617677964662099214",
+        "in": 3.6,
+        "out": 6.3,
+        "treatment": "none",
+        "zoom": 1.15,
+        "anchor": "top",
+        "file": "assets/s04.mp4",
+        "focus": 0.577
+      },
+      "sfx": null,
+      "est_sec": 2.0
+    },
+    {
+      "id": "s05",
+      "section": "block",
+      "vo": "Olivia Rodrigo. She'd write a song about you.",
+      "text": "2. OLIVIA",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.youtube.com/watch?v=uXymCnWk9LI",
+        "in": 155.8,
+        "out": 158.6,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "fit": "width",
+        "file": "assets/s05.mp4",
+        "focus": 0.501
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    },
+    {
+      "id": "s06",
+      "section": "block",
+      "vo": "Just pray it's not a breakup song.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.youtube.com/watch?v=uXymCnWk9LI",
+        "in": 83.0,
+        "out": 85.8,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "fit": "width",
+        "file": "assets/s06.mp4",
+        "focus": 0.507
+      },
+      "sfx": null,
+      "est_sec": 2.8
+    },
+    {
+      "id": "s07",
+      "section": "block",
+      "vo": "Tate McRae. She'd out-dance you at every party.",
+      "text": "3. TATE",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.tiktok.com/@tatemcrae/video/7697301244750073102",
+        "in": 0.0,
+        "out": 2.8,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s07.mp4",
+        "focus": 0.401
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    },
+    {
+      "id": "s08",
+      "section": "block",
+      "vo": "And never let you forget it.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.tiktok.com/@tatemcrae/video/7697301244750073102",
+        "in": 4.6,
+        "out": 7.4,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s08.mp4",
+        "focus": 0.452
+      },
+      "sfx": null,
+      "est_sec": 2.4
+    },
+    {
+      "id": "s09",
+      "section": "block",
+      "vo": "Sydney Sweeney. Movie star energy.",
+      "text": "4. SYDNEY",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.youtube.com/watch?v=2TeKpxRYmBQ",
+        "in": 0.3,
+        "out": 3.3,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "fit": "width",
+        "file": "assets/s09.mp4",
+        "focus": 0.26
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.0
+    },
+    {
+      "id": "s10",
+      "section": "block",
+      "vo": "Good luck keeping up.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.youtube.com/watch?v=2TeKpxRYmBQ",
+        "in": 8.0,
+        "out": 10.8,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "fit": "width",
+        "file": "assets/s10.mp4",
+        "focus": 0.507
+      },
+      "sfx": null,
+      "est_sec": 1.6
+    },
+    {
+      "id": "s11",
+      "section": "outro",
+      "vo": "So who's your Christmas girlfriend? Comment her name.",
+      "text": "WHO ARE YOU PICKING? 👇",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Celebrity Edition",
+        "source": "https://www.youtube.com/watch?v=Bqb9mMULcGI",
+        "in": 0.3,
+        "out": 3.2,
+        "treatment": "none",
+        "zoom": 1.15,
+        "anchor": "top",
+        "file": "assets/s11.mp4",
+        "focus": 0.466
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    }
+  ]
+}

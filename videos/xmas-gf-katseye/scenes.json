@@ -1,0 +1,208 @@
+{
+  "slug": "xmas-gf-katseye",
+  "format": "short",
+  "title": "Santa Gives You ONE KATSEYE Girl as Your Girlfriend 🎄",
+  "test": "Christmas GF series 4/5 · pick-one showcase · member IDs only from tagged clips (see dossier)",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Hip Hop 03.mp3",
+    "mood": "sensual",
+    "volume": 0.16,
+    "title": "Hip Hop 03",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "KATSEYE": "Cat's Eye",
+    "Manon": "Mah-non",
+    "Yoonchae": "Yoon-chay",
+    "Daniela": "Dahn-yella",
+    "Lara": "Lah-rah"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Santa's giving you one KATSEYE girl as your girlfriend.",
+      "text": "SANTA GIVES YOU ONE 🎁",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE KATSEYE Girl as Your Girlfriend 🎄",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7720690566584929550",
+        "in": 2.0,
+        "out": 4.4,
+        "treatment": "zoom-punch",
+        "zoom": 1.05,
+        "anchor": "top",
+        "file": "assets/s01.mp4",
+        "focus": 0.502
+      },
+      "sfx": "bass-hit",
+      "est_sec": 3.6
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "But only one. Choose carefully.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE KATSEYE Girl as Your Girlfriend 🎄",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7676542585825004813",
+        "in": 14.5,
+        "out": 16.4,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s02.mp4",
+        "focus": 0.53
+      },
+      "sfx": null,
+      "est_sec": 2.0
+    },
+    {
+      "id": "s03",
+      "section": "block",
+      "vo": "Sophia. The leader. She'd plan the perfect Christmas date.",
+      "text": "1. SOPHIA",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE KATSEYE Girl as Your Girlfriend 🎄",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7607508405175225613",
+        "in": 1.0,
+        "out": 4.0,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s03.mp4",
+        "focus": 0.502
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.6
+    },
+    {
+      "id": "s04",
+      "section": "block",
+      "vo": "Daniela. She'd out-dance your whole family.",
+      "text": "2. DANIELA",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE KATSEYE Girl as Your Girlfriend 🎄",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7711445961746205966",
+        "in": 1.5,
+        "out": 4.8,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s04.mp4",
+        "focus": 0.496
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.4
+    },
+    {
+      "id": "s05",
+      "section": "block",
+      "vo": "Lara. She'd sing you Christmas carols. On key.",
+      "text": "3. LARA",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE KATSEYE Girl as Your Girlfriend 🎄",
+        "source": "https://www.youtube.com/watch?v=YGs9LAosi9A",
+        "in": 63.0,
+        "out": 64.4,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "focus": 0.3,
+        "file": "assets/s05.mp4"
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    },
+    {
+      "id": "s06",
+      "section": "block",
+      "vo": "Megan. The funny one. Your mom would love her.",
+      "text": "4. MEGAN",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE KATSEYE Girl as Your Girlfriend 🎄",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7686906781754264845",
+        "in": 1.0,
+        "out": 4.2,
+        "treatment": "none",
+        "zoom": 1.2,
+        "anchor": "top",
+        "file": "assets/s06.mp4",
+        "focus": 0.5
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.6
+    },
+    {
+      "id": "s07",
+      "section": "block",
+      "vo": "Yoonchae. The youngest, and the sweetest.",
+      "text": "5. YOONCHAE",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE KATSEYE Girl as Your Girlfriend 🎄",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7676542585825004813",
+        "in": 10.8,
+        "out": 13.6,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s07.mp4",
+        "focus": 0.536
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.4
+    },
+    {
+      "id": "s08",
+      "section": "block",
+      "vo": "Manon. The cool one. Good luck impressing her.",
+      "text": "6. MANON",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE KATSEYE Girl as Your Girlfriend 🎄",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7566750643617025293",
+        "in": 6.0,
+        "out": 8.8,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s08.mp4",
+        "focus": 0.596
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    },
+    {
+      "id": "s09",
+      "section": "outro",
+      "vo": "So who's your Christmas girlfriend? Comment her name.",
+      "text": "WHO ARE YOU PICKING? 👇",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE KATSEYE Girl as Your Girlfriend 🎄",
+        "source": "https://www.tiktok.com/@katseyeworld/video/7720690566584929550",
+        "in": 2.0,
+        "out": 4.4,
+        "treatment": "none",
+        "zoom": 1.05,
+        "anchor": "top",
+        "file": "assets/s09.mp4",
+        "focus": 0.502
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    }
+  ]
+}

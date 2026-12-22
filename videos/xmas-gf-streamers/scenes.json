@@ -1,0 +1,247 @@
+{
+  "slug": "xmas-gf-streamers",
+  "format": "short",
+  "title": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+  "test": "Christmas GF series 5/5 · pick-one showcase · own TikToks/Shorts, solo, face-led",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Lo-Fi 03.mp3",
+    "mood": "sensual",
+    "volume": 0.16,
+    "title": "Lo-Fi 03",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Emiru": "Eh-mee-roo",
+    "Kyedae": "Kai-day",
+    "Pokimane": "Poh-kee-mon",
+    "Miata": "Mee-ah-tah"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Santa's giving you one of these girls as your girlfriend.",
+      "text": "SANTA GIVES YOU ONE 🎁",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.tiktok.com/@emiru/video/7721494096136670494",
+        "in": 0.0,
+        "out": 1.9,
+        "treatment": "zoom-punch",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s01.mp4",
+        "focus": 0.561
+      },
+      "sfx": "bass-hit",
+      "est_sec": 4.0
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "But only one. Choose carefully.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.tiktok.com/@extraemily/video/7580875724718869791",
+        "in": 12.6,
+        "out": 15.3,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s02.mp4",
+        "focus": 0.428
+      },
+      "sfx": null,
+      "est_sec": 2.0
+    },
+    {
+      "id": "s03",
+      "section": "block",
+      "vo": "Emiru. A new cosplay every week.",
+      "text": "1. EMIRU",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.tiktok.com/@emiru/video/7447643101486763294",
+        "in": 9.0,
+        "out": 11.6,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s03.mp4",
+        "focus": 0.396
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.4
+    },
+    {
+      "id": "s04",
+      "section": "block",
+      "vo": "You'd never date the same girl twice.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.tiktok.com/@emiru/video/7513751093659143455",
+        "in": 1.5,
+        "out": 4.3,
+        "treatment": "none",
+        "zoom": 1.15,
+        "anchor": "top",
+        "file": "assets/s04.mp4",
+        "focus": 0.538
+      },
+      "sfx": null,
+      "est_sec": 2.8
+    },
+    {
+      "id": "s05",
+      "section": "block",
+      "vo": "ExtraEmily. Down for literally anything.",
+      "text": "2. EMILY",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.tiktok.com/@extraemily/video/7580875724718869791",
+        "in": 5.6,
+        "out": 8.4,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s05.mp4",
+        "focus": 0.394
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.0
+    },
+    {
+      "id": "s06",
+      "section": "block",
+      "vo": "Christmas road trip? She just got a Miata.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.tiktok.com/@extraemily/video/7720793092269313311",
+        "in": 0.0,
+        "out": 2.2,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s06.mp4",
+        "focus": 0.414
+      },
+      "sfx": null,
+      "est_sec": 3.2
+    },
+    {
+      "id": "s07",
+      "section": "block",
+      "vo": "Kyedae. She'd laugh at all your jokes.",
+      "text": "3. KYEDAE",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.tiktok.com/@kyedae/video/7475807410209164599",
+        "in": 41.0,
+        "out": 43.8,
+        "treatment": "none",
+        "zoom": 1.7,
+        "anchor": "top",
+        "file": "assets/s07.mp4",
+        "focus": 0.665
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.8
+    },
+    {
+      "id": "s08",
+      "section": "block",
+      "vo": "Even the bad ones.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.tiktok.com/@kyedae/video/7475807410209164599",
+        "in": 57.8,
+        "out": 60.4,
+        "treatment": "none",
+        "zoom": 1.7,
+        "anchor": "top",
+        "file": "assets/s08.mp4",
+        "focus": 0.742
+      },
+      "sfx": null,
+      "est_sec": 1.6
+    },
+    {
+      "id": "s09",
+      "section": "block",
+      "vo": "Pokimane. The original streamer girl.",
+      "text": "4. POKIMANE",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.youtube.com/shorts/h8dWrDiYW9w",
+        "in": 0.0,
+        "out": 2.7,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s09.mp4",
+        "focus": 0.46
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.0
+    },
+    {
+      "id": "s10",
+      "section": "block",
+      "vo": "Now in her K-pop idol era.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.youtube.com/shorts/h8dWrDiYW9w",
+        "in": 5.3,
+        "out": 8.0,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s10.mp4",
+        "focus": 0.718
+      },
+      "sfx": null,
+      "est_sec": 2.4
+    },
+    {
+      "id": "s11",
+      "section": "outro",
+      "vo": "So who's your Christmas girlfriend? Comment her name.",
+      "text": "WHO ARE YOU PICKING? 👇",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Streamer Girls Edition",
+        "source": "https://www.tiktok.com/@emiru/video/7721494096136670494",
+        "in": 0.0,
+        "out": 1.9,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s11.mp4",
+        "focus": 0.561
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    }
+  ]
+}

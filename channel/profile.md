@@ -87,6 +87,23 @@ Lessons:
 3. Alabama Barker pulled women 13–17. Kardashian-adjacent topics attract a different audience from ours.
 4. Subs are still ~0–1 per Short. Storyline chains (Breckie: Jynxzi → N3on) are the only thing lifting views over time, so keep them going.
 
+## Shorts batch 6 results (checked 2026-12-21, since published)
+| Short | Up | Views | Stayed | Avg viewed (est.) | Subs | Traffic | Seed |
+|---|---|---|---|---|---|---|---|
+| Is Manon Coming Back to KATSEYE? | Dec 16 | **13.8K, climbing** (5.7K in 48h) | **74.0%** (best ever) | ~18.7s / 44s (43%) | **+15** | feed 67% / search 31% | Women 35–44, US 26%, India 18% |
+| What Is KATSEYE? | Dec 19 | **6.5K, climbing** (6.6K in 48h) | 53.4% | ~10.2s / 40s (26%) | +8 | feed 71% / search 28% | Women 35–44, US 23%, India 10% |
+| Is Sophie Rain Dating JShock? | Dec 17 | 3.3K, above typical (411 in 48h) | 54.1% | ~12.1s / 45s (27%) | +2 | 48h: search 80% | Men 13–17, US 24% |
+| Gunna Bought Her a G-Wagon… | Dec 14 | 1.7K, below typical (57 in 48h) | 64.3% | ~16.9s / 41s (42%) | +2 | feed 71% / search 26% | Men 35–44, US 29% |
+| Are Kai Cenat and Gigi Back Together? | Dec 15 | 1.6K, typical (149 in 48h) | 46.0% | ~11.7s / 41s (29%) | +1 | feed 73% / search 18% | Men 25–34, US 22% |
+| Did Sophie Rain and Natalie Reynolds Really Fight? | Dec 18 | 1.1K, below typical (33 in 48h) | 58.1% | ~12.4s / 37s (34%) | 0 | **feed 95% / search 3%** | Men 25–34, India 12% |
+
+Lessons:
+1. **KATSEYE broke out.** The two KATSEYE Shorts got 20.3K of the batch's 28K views and 23 of its 28 subs. Those are the first real sub numbers. They are the first Shorts the feed kept pushing for days, not just search. The audience is new: women 35–44, plus India. It's a different crowd from the men 18–34 Sophie Rain / streamer viewers.
+2. **Open on the news, not the title.** Manon opened on "Sophia is coming back in January" (news, answer-first) and got 74% stayed. "What Is KATSEYE?" opened by reading the title aloud and fell off a cliff in the first ~5s (53%). It still won on topic momentum, probably with spillover from the Manon Short.
+3. **No search demand = ~1K ceiling, confirmed again.** Sophie × Natalie had 3% search and died at 1.1K. Sophie × JShock lives on search (80% of the last 48h).
+4. **Women first.** Kai Cenat × Gigi led with him (title + first line) and got 46%. Gunna × Briana led with him and his gift, not her name. Both died at ~1.6K.
+5. Sophie Rain topics seed to **men 13–17**. She is an adult creator, so keep every Sophie Rain video strictly clean (no OF framing in visuals or titles).
+
 ## Positioning (going forward)
 **ModelVault = the internet-fame channel.** It covers how creators, influencers and celebrities blew up, the viral moments, the drama, the money, the downfalls, and the AI models taking their jobs.
 

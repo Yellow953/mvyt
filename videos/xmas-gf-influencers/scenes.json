@@ -1,0 +1,246 @@
+{
+  "slug": "xmas-gf-influencers",
+  "format": "short",
+  "title": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+  "test": "Christmas GF series 2/5 · pick-one showcase · native vertical, solo, face-led",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - C.B.P.D.mp3",
+    "mood": "sensual",
+    "volume": 0.16,
+    "title": "C.B.P.D",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "Pinkchyu": "Pink-chew",
+    "Aishah Sofey": "Eye-sha So-fay",
+    "Breckie": "Brekkie"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Santa's giving you one of these girls as your girlfriend.",
+      "text": "SANTA GIVES YOU ONE 🎁",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@sophieraiin/video/7713355413021838606",
+        "in": 0.4,
+        "out": 3.2,
+        "treatment": "zoom-punch",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s01.mp4",
+        "focus": 0.398
+      },
+      "sfx": "bass-hit",
+      "est_sec": 4.0
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "But only one. Choose carefully.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@aishah/video/7716349901084331277",
+        "in": 0.0,
+        "out": 2.6,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s02.mp4",
+        "focus": 0.476
+      },
+      "sfx": null,
+      "est_sec": 2.0
+    },
+    {
+      "id": "s03",
+      "section": "block",
+      "vo": "Sophie Rain. The internet's favorite girl next door.",
+      "text": "1. SOPHIE",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@sophieraiin/video/7712275759397735693",
+        "in": 0.0,
+        "out": 2.6,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s03.mp4",
+        "focus": 0.695
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    },
+    {
+      "id": "s04",
+      "section": "block",
+      "vo": "Half your For You page already agrees.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@sophieraiin/video/7713355413021838606",
+        "in": 3.4,
+        "out": 6.2,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s04.mp4",
+        "focus": 0.458
+      },
+      "sfx": null,
+      "est_sec": 2.8
+    },
+    {
+      "id": "s05",
+      "section": "block",
+      "vo": "Breckie Hill. She'd rank your comment section.",
+      "text": "2. BRECKIE",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@breckiehill/video/7698199518331866381",
+        "in": 2.4,
+        "out": 5.2,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s05.mp4",
+        "focus": 0.556
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.8
+    },
+    {
+      "id": "s06",
+      "section": "block",
+      "vo": "Then she'd rank you.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@breckiehill/video/7698199518331866381",
+        "in": 7.8,
+        "out": 10.5,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s06.mp4",
+        "focus": 0.53
+      },
+      "sfx": null,
+      "est_sec": 1.6
+    },
+    {
+      "id": "s07",
+      "section": "block",
+      "vo": "Pinkchyu. A goth girl for Christmas.",
+      "text": "3. PINKCHYU",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@pinkchyu/video/7719985836191649037",
+        "in": 0.0,
+        "out": 2.7,
+        "treatment": "none",
+        "zoom": 1.15,
+        "anchor": "top",
+        "file": "assets/s07.mp4",
+        "focus": 0.513
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.4
+    },
+    {
+      "id": "s08",
+      "section": "block",
+      "vo": "She'd decorate the whole tree in black.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@pinkchyu/video/7655836188242136333",
+        "in": 2.7,
+        "out": 5.4,
+        "treatment": "none",
+        "zoom": 1.2,
+        "anchor": "top",
+        "file": "assets/s08.mp4",
+        "focus": 0.497
+      },
+      "sfx": null,
+      "est_sec": 2.8
+    },
+    {
+      "id": "s09",
+      "section": "block",
+      "vo": "Aishah Sofey. Already in the Christmas sweater.",
+      "text": "4. AISHAH",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@aishah/video/7716349901084331277",
+        "in": 3.0,
+        "out": 6.0,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s09.mp4",
+        "focus": 0.455
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.8
+    },
+    {
+      "id": "s10",
+      "section": "block",
+      "vo": "Plus a Santa hat. She came ready.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@aishah/video/7717392036168568077",
+        "in": 0.0,
+        "out": 2.8,
+        "treatment": "none",
+        "zoom": 1.35,
+        "anchor": "top",
+        "file": "assets/s10.mp4",
+        "focus": 0.469
+      },
+      "sfx": null,
+      "est_sec": 2.8
+    },
+    {
+      "id": "s11",
+      "section": "outro",
+      "vo": "So who's your Christmas girlfriend? Comment her name.",
+      "text": "WHO ARE YOU PICKING? 👇",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 Influencer Edition",
+        "source": "https://www.tiktok.com/@sophieraiin/video/7713355413021838606",
+        "in": 0.4,
+        "out": 3.2,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s11.mp4",
+        "focus": 0.398
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    }
+  ]
+}

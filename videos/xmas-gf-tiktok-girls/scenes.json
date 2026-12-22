@@ -1,0 +1,286 @@
+{
+  "slug": "xmas-gf-tiktok-girls",
+  "format": "short",
+  "title": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+  "test": "Christmas GF series 1/5 · pick-one showcase · native vertical, solo, face-led",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.1
+  },
+  "framing": "4:5",
+  "music": {
+    "file": "_lib/music/sensual/Mixkit - Baileys.mp3",
+    "mood": "sensual",
+    "volume": 0.16,
+    "title": "Baileys",
+    "artist": "Mixkit"
+  },
+  "pron": {
+    "D'Amelio": "Dah-meel-ee-oh",
+    "Alix Earle": "Alex Earl",
+    "Nara": "Nah-rah"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "section": "hook",
+      "vo": "Santa's giving you one of these girls as your girlfriend.",
+      "text": "SANTA GIVES YOU ONE 🎁",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@alixearle/video/7719971589558783262",
+        "in": 0.0,
+        "out": 2.6,
+        "treatment": "zoom-punch",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s01.mp4",
+        "focus": 0.458
+      },
+      "sfx": "bass-hit",
+      "est_sec": 4.0
+    },
+    {
+      "id": "s02",
+      "section": "hook",
+      "vo": "But only one. Choose carefully.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@brookemonk_/video/7715927621665557791",
+        "in": 8.6,
+        "out": 11.6,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s02.mp4",
+        "focus": 0.501
+      },
+      "sfx": null,
+      "est_sec": 2.0
+    },
+    {
+      "id": "s03",
+      "section": "block",
+      "vo": "Charli D'Amelio. She'd teach you every dance.",
+      "text": "1. CHARLI",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@charlidamelio/video/7714059894126611726",
+        "in": 0.8,
+        "out": 3.4,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s03.mp4",
+        "focus": 0.564
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.8
+    },
+    {
+      "id": "s04",
+      "section": "block",
+      "vo": "You'd still be bad at it.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@charlidamelio/video/7713063606870494478",
+        "in": 3.6,
+        "out": 6.4,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s04.mp4",
+        "focus": 0.604
+      },
+      "sfx": null,
+      "est_sec": 2.4
+    },
+    {
+      "id": "s05",
+      "section": "block",
+      "vo": "Livvy Dunne. Gold medal energy.",
+      "text": "2. LIVVY",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@livvy/video/7682132799456808206",
+        "in": 4.9,
+        "out": 7.6,
+        "treatment": "none",
+        "zoom": 1.15,
+        "anchor": "top",
+        "file": "assets/s05.mp4",
+        "focus": 0.458
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.0
+    },
+    {
+      "id": "s06",
+      "section": "block",
+      "vo": "One problem. Her boyfriend pitches in the MLB.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@livvy/video/7715193523334630670",
+        "in": 2.2,
+        "out": 5.4,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s06.mp4",
+        "focus": 0.211
+      },
+      "sfx": null,
+      "est_sec": 3.2
+    },
+    {
+      "id": "s07",
+      "section": "block",
+      "vo": "Alix Earle. Just turned twenty-six.",
+      "text": "3. ALIX",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@alixearle/video/7720769798178688286",
+        "in": 1.8,
+        "out": 3.4,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s07.mp4",
+        "focus": 0.363
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.0
+    },
+    {
+      "id": "s08",
+      "section": "block",
+      "vo": "Every party gets better when she walks in.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@alixearle/video/7720769798178688286",
+        "in": 0.0,
+        "out": 1.7,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s08.mp4",
+        "focus": 0.433
+      },
+      "sfx": null,
+      "est_sec": 3.2
+    },
+    {
+      "id": "s09",
+      "section": "block",
+      "vo": "Brooke Monk. The girl next door.",
+      "text": "4. BROOKE",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@brookemonk_/video/7719281575854116126",
+        "in": 0.0,
+        "out": 2.6,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s09.mp4",
+        "focus": 0.476
+      },
+      "sfx": "whoosh",
+      "est_sec": 2.4
+    },
+    {
+      "id": "s10",
+      "section": "block",
+      "vo": "Funny, sweet, and way out of your league.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@brookemonk_/video/7715927621665557791",
+        "in": 4.2,
+        "out": 6.6,
+        "treatment": "none",
+        "zoom": 1.0,
+        "anchor": "top",
+        "file": "assets/s10.mp4",
+        "focus": 0.501
+      },
+      "sfx": null,
+      "est_sec": 3.2
+    },
+    {
+      "id": "s11",
+      "section": "block",
+      "vo": "Nara Smith. She'd cook Christmas dinner from scratch.",
+      "text": "5. NARA",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@naraazizasmith/video/7692570341473783053",
+        "in": 0.0,
+        "out": 2.2,
+        "treatment": "none",
+        "zoom": 1.2,
+        "anchor": "top",
+        "file": "assets/s11.mp4",
+        "focus": 0.488
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    },
+    {
+      "id": "s12",
+      "section": "block",
+      "vo": "In a gown.",
+      "text": null,
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@naraazizasmith/video/7701118021900832014",
+        "in": 0.0,
+        "out": 2.4,
+        "treatment": "none",
+        "zoom": 1.15,
+        "anchor": "top",
+        "file": "assets/s12.mp4",
+        "focus": 0.54
+      },
+      "sfx": null,
+      "est_sec": 1.6
+    },
+    {
+      "id": "s13",
+      "section": "outro",
+      "vo": "So who's your Christmas girlfriend? Comment her name.",
+      "text": "WHO ARE YOU PICKING? 👇",
+      "visual": {
+        "type": "clip",
+        "query": "Santa Gives You ONE as Your Girlfriend 🎄 TikTok Girls Edition",
+        "source": "https://www.tiktok.com/@alixearle/video/7719971589558783262",
+        "in": 0.0,
+        "out": 2.6,
+        "treatment": "none",
+        "zoom": 1.1,
+        "anchor": "top",
+        "file": "assets/s13.mp4",
+        "focus": 0.458
+      },
+      "sfx": "whoosh",
+      "est_sec": 3.2
+    }
+  ]
+}
